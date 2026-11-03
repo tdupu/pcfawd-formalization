@@ -3,12 +3,15 @@
 A Lean 4 / Mathlib formalization of "PCF all the way down", from the manuscript
 
 > Taylor Dupuy, Alon Levy, Thomas Tucker and Zhuoran Wang, *PCF all the way
-> down*. Manuscript in preparation; not yet public.
+> down*. Article in preparation.
 
-The manuscript is not included here yet. References in the Lean sources and documentation
-to `latex/paper.tex` (characteristic zero, divisors) and `latex/paper-p.tex` (characteristic
-`p`, every codimension) and their `\label`s (for example `cor:pcfawd`) are to its two
-versions. Declaration docstrings in `char-zero/lean` also give the current result number.
+The standalone manuscripts are not included here. The mathematical body of
+the characteristic-zero article is available as a source blueprint in
+[`char-zero/blueprint/`](char-zero/blueprint/). References in the Lean sources
+and documentation to `paper.tex` (characteristic zero, divisors) and
+`paper-p.tex` (characteristic `p`, every codimension) and their `\label`s
+(for example `cor:pcfawd`) are to the two manuscript versions. Declaration
+docstrings in `char-zero/lean` also give the current result number.
 
 ## Layout
 
@@ -19,7 +22,7 @@ registry project, and both build on the shared library.
 | --- | --- |
 | `library/` | The shared Lean development: Lake package `pcfawd`, library `Pcf`. |
 | `char-zero/lean/` | Formalization of `paper.tex`: Lake project requiring `../../library`, with its Palomar Challenge, Solution, Comparator configuration and `formalization.yaml`. See its `readme.md`. |
-| `char-zero/blueprint/` | Blueprint for `paper.tex` (in preparation). |
+| `char-zero/blueprint/` | Source blueprint for the mathematical body of `paper.tex`, with checked Lean declaration links. |
 | `char-p/lean/` | Formalization of `paper-p.tex`: Lake project requiring `../../library`. See its `readme.md` and [`char-p/THEOREM-A.md`](char-p/THEOREM-A.md). |
 | `char-p/blueprint/` | Blueprint for `paper-p.tex` (in preparation). |
 | `legacy/entry-0/` | The earlier single-project Palomar package, superseded by the per-manuscript projects and never registered. Not built. |
@@ -73,9 +76,12 @@ and 2026-10-22, into one; the individual commits are not reproduced here.
 
 ## Palomar status
 
-An earlier single-project package (now `legacy/entry-0/`) was submitted on 2026-10-17 and
-not registered. The characteristic-zero project is being submitted as its own entry; the
-characteristic-`p` project will be submitted separately. Nothing is registered yet.
+The characteristic-zero project is registered as
+[PALOMAR-2026-10-30-000004, version 1](https://palomar-registry.org/entry?id=PALOMAR-2026-10-30-000004&version=1),
+from source commit `05890ba0b0453c289157df45c5bbe472551b1025`.
+The characteristic-`p` project has no public registry entry yet. Its local
+package records no submission. An earlier single-project package (now
+`legacy/entry-0/`) was submitted on 2026-10-17 and never registered.
 
 ## License
 

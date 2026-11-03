@@ -2,9 +2,11 @@
 
 This Lake project formalizes the characteristic-zero manuscript
 *PCF all the way down* (`paper.tex`, cited by its LaTeX `\label`s). The
-manuscript is private and not included in this repository. The shared `../../library/Pcf/`
-library supplies the geometric proofs and is a local Lake dependency. From this
-directory, run `lake build main PaperCharZeroChallenge PaperCharZeroSolution`.
+standalone manuscript is not included in this repository; its mathematical
+body is available in the [source blueprint](../blueprint/). The shared
+`../../library/Pcf/` library supplies the geometric proofs and is a local
+Lake dependency. From this directory, run
+`lake build main PaperCharZeroChallenge PaperCharZeroSolution`.
 
 ## Checked source map
 

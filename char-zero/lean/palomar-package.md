@@ -3,8 +3,9 @@
 Prepared 2026-10-28 for project path `char-zero/lean` (formerly `lean/paper-char-zero`). This is a new
 package; the earlier Entry 0 package is kept, unbuilt, in `legacy/entry-0/`.
 Its preflight workflow is
-`.github/workflows/palomar-preflight-char-zero.yml`. No registration is
-claimed by this file.
+`.github/workflows/palomar-preflight-char-zero.yml`. This project is
+[registered at Palomar as PALOMAR-2026-10-30-000004, version 1](https://palomar-registry.org/entry?id=PALOMAR-2026-10-30-000004&version=1),
+from source commit `05890ba0b0453c289157df45c5bbe472551b1025`.
 
 ## Selected statements and proof route
 
@@ -92,9 +93,9 @@ Official Palomar evidence (2026-10-29):
   kernel and con-ron accepted the solution; the shared library was recorded as the
   contained path dependency `library`.
 - Submission `2gwpmcnugs00` at that commit passed mechanical verification, the Challenge
-  renderability check and editorial review with no blocking problem and no warning. It is
-  being replaced by a submission at a later commit that changes only the metadata title
-  to "PCF all the way down", the title of `paper.tex`; the Lean sources are unchanged.
+  renderability check and editorial review with no blocking problem and no warning. It was
+  superseded by the registered version at a later commit that changed only the metadata
+  title to "PCF all the way down", the title of `paper.tex`; the Lean sources were unchanged.
 
 Package source SHA-256 values:
 
@@ -111,9 +112,10 @@ Package source SHA-256 values:
 `formalization.yaml` describes the two headline results and their
 nonvacuity witnesses as the selected statements, and lists the other results
 the project builds. It preserves the parent project's recorded human
-authorship, maintainership, license, and manuscript authorship. The manuscript
-is private/unpublished and is **not** present in this public repository. Its
-full wording cannot currently be independently verified from a public source.
+authorship, maintainership, license, and manuscript authorship. The standalone
+manuscript is in preparation and is **not** present in this public repository.
+Its mathematical body is available in the [source blueprint](../blueprint/);
+the full wording cannot currently be independently verified from a public source.
 The [current policy, §3.3](https://github.com/PalomarRegistry/PalomarPolicy/blob/main/CONTRIBUTING.md#33-mathematical-sources-and-related-formalisations)
 allows private and unarchivable mathematical sources when this limitation is
 disclosed; it does not require publishing the private manuscript here.
@@ -124,8 +126,8 @@ this project (see `readme.md` for modeling choices). They are not selected
 statements of this entry. The complex-analytic local-degree sentence of
 `rem:why-normalized` is not formalized.
 
-For submission, retain a full exact-commit Linux preflight report for this
-project and its own Comparator/metadata paths, with the workflow and pipeline
-pinned to the same full SHA. The legacy Entry 0 workflow in `legacy/entry-0/` must not be mistaken for
-verification of this target. Rendering, editorial review, and registration
-remain subsequent steps. See the [official preflight instructions](https://submit.palomar-registry.org/llms.txt).
+The registered entry's exact-commit preflight and review are recorded above.
+The legacy Entry 0 workflow in `legacy/entry-0/` is separate from the
+verification of this target. See the
+[official preflight instructions](https://submit.palomar-registry.org/llms.txt)
+for future submissions.
