@@ -3,10 +3,16 @@
 Prepared 2026-10-29 for project path `char-p/lean`, modelled on the
 characteristic-zero package in `char-zero/lean`. Its preflight workflow is
 `.github/workflows/palomar-preflight-char-p.yml` (request id `pcharppre001`).
-The statement and source-scope account was refreshed on 2026-11-01 against
+The statement and source-scope account was refreshed on 2026-11-04 against
 the private `pcf/latex/paper-p.tex` working copy (SHA-256
-`d2a859406d6a02f718c9bb5a2c7a57e1f2a17a692c1f0b5e7c829eb86c220c8d`); the source digest is
-recorded in the target-specific metadata. The October 29 build and review receipts remain historical.
+`56e91893a8588a0c83fb9a13e3f0d9ae28d54502b2899708389f67d5c8fc8dbb`) and the shared library at commit
+`dcfcb512f9cc10c4d11551de7a79f828418cf9b7`; the source digest is recorded in the target-specific
+metadata. A 2026-11-04 AI claim-level review of the manuscript pinned the
+digest `14f29b99d210238a92e13047921746a7fcc423f72f7192efe54eeb7c04876a7f`, which differs from the working copy's
+digest above (the commit message of the working copy mentions edits that may postdate
+the pin); the difference has not been reconciled by a diff against the
+reviewed text. The October 29 build and
+review receipts remain historical.
 No submission or registration has occurred, and none is claimed by this file.
 Preparing this package and submitting it are separate acts; submission needs
 its own explicit authorization.
@@ -94,8 +100,8 @@ scheme hypotheses:
 The current source comparison is against private `pcf/latex/paper-p.tex`,
 Theorem `thm:A` and Definitions `def:prime-to-p`,
 `def:geometric-length`, `def:crit-branch`, `def:pcf`, and `def:pcfawd`.
-The source digest and current local verification are in the 2026-11-01
-alignment audit in the authors' private working repository. The older October 29 comparison did not
+The source digest and local verification are in the 2026-11-01
+alignment audit and the 2026-11-04 claim-level fidelity review in the authors' private working repository. The older October 29 comparison did not
 cover the source's subsequent changes. The selected statement is still the
 two-case headline Theorem A; the current manuscript is not selected in full.
 
@@ -164,10 +170,13 @@ From this directory:
 lake build main PaperCharPChallenge PaperCharPSolution
 ```
 
-This passed on 2026-10-29 with `Build completed successfully (3992 jobs)`. The
+This passed on 2026-10-29 and again on 2026-11-04 (against library commit
+`dcfcb512f9cc10c4d11551de7a79f828418cf9b7`) with
+`Build completed successfully (3992 jobs)`; a plain `lake build` also passed
+on 2026-11-04 (3982 jobs). The
 only warnings in these modules are the four intended
 `declaration uses 'sorry'` warnings in the Challenge, at the four selected
-theorems. `#print axioms` in the Solution:
+theorems. `#print axioms` in the Solution (unchanged on 2026-11-04):
 
 ```text
 'PaperCharP.Palomar.theoremA_positiveCharacteristic' depends on axioms: [propext, Classical.choice, Quot.sound]
@@ -191,7 +200,8 @@ comparison and not a rejection. An unsandboxed local run was not performed.
 preflight runs.** The definitional match rests, for now, on the verbatim
 textual copy checked above. The Solution export was SHA-256
 `52dfc39c553d4be864bb1fbf1a0cccf2ed41e77a9e9cec5451f6982f70787bf3` (2026-10-29,
-uncommitted sources).
+uncommitted sources); regenerated on 2026-11-04 against library commit
+`dcfcb512f9cc10c4d11551de7a79f828418cf9b7`, it is identical.
 
 For submission, keep a full exact-commit Linux preflight report for this
 project, with the workflow and pipeline pinned to the same full SHA. See the

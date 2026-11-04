@@ -110,7 +110,7 @@ sources:
   - title: "PCF all the way down: preperiodic subvarieties in any codimension, in any characteristic"
     type: paper
     authors: [Taylor Dupuy, Thomas Tucker, Zhuoran Wang]
-    identifier: "Private manuscript paper-p.tex; SHA-256 d2a859406d6a02f718c9bb5a2c7a57e1f2a17a692c1f0b5e7c829eb86c220c8d; working copy 2026-11-01"
+    identifier: "Private manuscript paper-p.tex; SHA-256 56e91893a8588a0c83fb9a13e3f0d9ae28d54502b2899708389f67d5c8fc8dbb; working copy 2026-11-04"
     relationship: adapts
     author_endorsement: participated
     note: >
@@ -164,9 +164,16 @@ review:
     earlier paper-p.tex snapshot. A 2026-11-01 local review checked the
     revised Theorem thm:A and Definitions def:prime-to-p,
     def:geometric-length, def:crit-branch, def:pcf and def:pcfawd against
-    the selected full types and bridge definitions. The new example and
-    covered-returns proposition are outside the selected scope. No human
-    author review or Palomar review is claimed. Current local build evidence
-    and remaining verification limits are recorded in palomar-package.md.
-    A full exact-commit Palomar preflight and the subsequent editorial
-    process remain separate requirements.
+    the selected full types and bridge definitions. A 2026-11-04 AI
+    claim-level review of the whole manuscript (60 of its 63 labelled items
+    recorded FORMALIZED against the shared library at commit
+    dcfcb512f9cc10c4d11551de7a79f828418cf9b7; the three others are ex:periodic-curve-no-divisor, which has
+    no Lean, and two items that are not claims) found the selected
+    statements still matching; the review pinned a source digest that
+    differs from the one above, which is the digest of the working copy
+    at packaging time. The example and covered-returns proposition are
+    outside the selected scope. No human author review or Palomar review
+    is claimed. Current local build evidence and remaining verification
+    limits are recorded in palomar-package.md. A full exact-commit Palomar
+    preflight and the subsequent editorial process remain separate
+    requirements.

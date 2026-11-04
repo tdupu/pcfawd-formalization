@@ -12,3 +12,9 @@ On 2026-10-29, after the repository was reorganized into `library/`,
 `propext`, `Classical.choice`, `Quot.sound`; every printed axiom set in the
 build is a subset of these. This file does not claim a fidelity audit of
 `paper-p.tex`; see [`../THEOREM-A.md`](../THEOREM-A.md).
+
+On 2026-11-04, against library commit `dcfcb512f9cc10c4d11551de7a79f828418cf9b7`,
+`lake build` succeeded here (3982 jobs) and `lake build main PaperCharPChallenge
+PaperCharPSolution` succeeded (3992 jobs) with the same printed axioms
+(`propext`, `Classical.choice`, `Quot.sound`). The Palomar package is described
+in `palomar-package.md`.
