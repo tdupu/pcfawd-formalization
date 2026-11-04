@@ -9,7 +9,7 @@ public import Pcf.Bounding.GlobalNormalizationMorphism
 public import Pcf.Bounding.PaperPProjectiveDominant
 
 /-!
-# Uniqueness of the normalization lift (`paper-p.tex`, l. 303–311)
+# Uniqueness of the normalization lift (`paper-p.tex`)
 
 A finite surjective morphism `g : A → B` of integral schemes has at most one
 lift `g̃ : Ã → B̃` with `ν_B ∘ g̃ = g ∘ ν_A`; the canonical lift
@@ -104,7 +104,7 @@ theorem specField_hom_ext_of_genericPoint {K : Type u} [Field K] {N A : Scheme.{
   rw [← e1, ← e2]
   exact hres
 
-/-- **`paper-p.tex`, l. 303–311.** Any two lifts `l₁ l₂ : Ã → B̃` of a finite
+/-- **`paper-p.tex`.** Any two lifts `l₁ l₂ : Ã → B̃` of a finite
 dominant `π : A → B` of integral schemes with `ν_B ∘ lᵢ = π ∘ ν_A` coincide.
 The target normalization map is assumed finite, as it is for varieties. -/
 theorem normalization_lift_unique {X Y : Scheme.{u}} [IsIntegral X] [IsIntegral Y]

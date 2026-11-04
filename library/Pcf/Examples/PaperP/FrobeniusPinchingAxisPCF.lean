@@ -299,7 +299,7 @@ instance structureMapB_finiteType : LocallyOfFiniteType (structureMapB k p) := b
 
 /-- **`f|_B : u ↦ u²` is PCF** (when `2 ≠ 0` in `k`).
 
-`paper-p.tex` correspondence: Example 4.5 (`ex:frobenius-pinching`). -/
+`paper-p.tex` correspondence: Example 4.6 (`ex:frobenius-pinching`). -/
 theorem g_isSeparableNormalizedPCF (h2 : (2 : k) ≠ 0) :
     Pcf.IsSeparableNormalizedPCF k (structureMapB k p) (g k p) := by
   apply (Pcf.isSeparableNormalizedPCF_iff_downstairs k (structureMapB k p) _).2

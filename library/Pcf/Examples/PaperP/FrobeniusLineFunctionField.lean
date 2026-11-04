@@ -97,7 +97,7 @@ omit [CharP k p] in
 omit [CharP k p] in
 /-- The image of the actual function-field map is exactly `k(u^p)`.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem lineFunctionFieldMap_fieldRange :
     (lineFunctionFieldMap k p).fieldRange = powerSubfield k p := by
   rw [AlgHom.fieldRange_eq_map, ← RatFunc.adjoin_X, IntermediateField.adjoin_map]
@@ -135,7 +135,7 @@ private theorem fieldRange_isSeparable_of_hom {k K E : Type*} [Field k] [Field K
 /-- The actual fraction-field extension of the affine Frobenius restriction
 is not separable; its image is identified above with `k(u^p)`.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem lineFunctionFieldMap_not_isSeparable :
     letI := (lineFunctionFieldMap k p).toRingHom.toAlgebra
     ¬ Algebra.IsSeparable (RatFunc k) (RatFunc k) := by

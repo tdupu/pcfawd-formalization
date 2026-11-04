@@ -15,7 +15,7 @@ On an integral locally Noetherian scheme the local ring at a codimension-one
 point is a one-dimensional Noetherian local domain, so it is regular exactly
 when it is a DVR, exactly when it is integrally closed. This turns the
 integrally-closed hypotheses of `PaperPCodimOneNormalLoci` into the source's
-literal "regular in codimension one" (`paper-p.tex`, l. 2227–2229 and
+literal "regular in codimension one" (`paper-p.tex` and
 l. 2375–2378).
 -/
 

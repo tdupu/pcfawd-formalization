@@ -247,7 +247,7 @@ instance alphaF_isDominant : IsDominant (alphaF k) := by
 
 /-- **`F` has generic degree 2.**
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 theorem bigF_genericDegree :
     letI := ((bigF k i hi).stalkMap (genericPoint (EP1 k))).hom.toAlgebra
     Module.finrank ((EP1 k).presheaf.stalk (bigF k i hi (genericPoint (EP1 k))))
@@ -290,7 +290,7 @@ theorem bigF_isPrimeToPMonodromyMap (p : ℕ) [Fact p.Prime] (hp2 : p ≠ 2) :
 
 /-- **`F` has prime-to-3 monodromy.**
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 theorem bigF_isPrimeToThreeMonodromy : Pcf.IsPrimeToPMonodromyMap 3 (bigF k i hi) :=
   haveI : Fact (Nat.Prime 3) := ⟨Nat.prime_three⟩
   bigF_isPrimeToPMonodromyMap k i hi 3 (by decide)

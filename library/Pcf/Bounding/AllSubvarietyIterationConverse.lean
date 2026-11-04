@@ -100,7 +100,7 @@ theorem isPCFAllSubvarietiesAtDepth_of_pow
 /-- `paper-p.tex`, Lemma `lem:allsubvar-iterate`, for the actual recursive
 all-subvariety predicate and every positive iterate.
 
-`paper-p.tex` correspondence: Lemma 9.3 (`lem:allsubvar-iterate`). -/
+`paper-p.tex` correspondence: Lemma 9.2 (`lem:allsubvar-iterate`). -/
 theorem isPCFAllSubvarieties_pow_iff
     (k : Type u) [Field k]
     {X : Scheme.{u}} (s : X ⟶ Spec (.of k)) [LocallyOfFiniteType s]

@@ -11,7 +11,7 @@ public import Mathlib.RingTheory.TensorProduct.Quotient
 public import Mathlib.RingTheory.Localization.AtPrime.Basic
 
 /-!
-# Fibre decomposition over a codimension-one point (`paper-p.tex`, l. 364–371)
+# Fibre decomposition over a codimension-one point (`paper-p.tex`)
 
 The source: the fibre of `g̃` over the generic point of `Ẽ` is
 `∏_{D̃} 𝒪_{Ã,D̃}/𝔪_{D̃}^{e(D̃/Ẽ)}`, the product over the divisors `D̃` above `Ẽ`.

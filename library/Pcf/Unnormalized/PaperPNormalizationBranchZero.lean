@@ -11,7 +11,7 @@ public import Pcf.Bounding.SchemeDeltaEtaleNoetherian
 /-!
 # The normalized branch locus as the image of `branch₀` of the lift
 
-`paper-p.tex`, l. 405–410 and l. 2104–2106: in characteristic zero,
+`paper-p.tex` and: in characteristic zero,
 `branch(g) = ν_B(branch₀(g̃))`, where `g̃` is the lift of `g` to the
 normalizations and `branch₀(g̃)` is the union of the divisors of `B̃` over
 whose generic point the fibre of `g̃` is not reduced. The same holds with the
@@ -77,7 +77,7 @@ theorem schemeDivisorNonUnramifiedLocus_eq_nonEtale_of_normal_charZero
     omega
   exact (schemeDivisorDelta_eq_one_iff_formallyEtale F Q).mp hδ
 
-/-- **`paper-p.tex`, l. 405–410 and l. 2104–2106.** In characteristic zero,
+/-- **`paper-p.tex` and.** In characteristic zero,
 the normalized branch locus of `g : A → B` is the image under `ν_B` of the
 unnormalized branch locus `branch₀(g̃)` of the lift `g̃` to the
 normalizations (the divisors of `B̃` over whose generic point the fibre of

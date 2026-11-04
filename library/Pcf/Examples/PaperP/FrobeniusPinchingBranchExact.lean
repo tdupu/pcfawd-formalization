@@ -244,7 +244,7 @@ theorem weightedBranchPointSet_eq (h2 : (2 : k) ≠ 0) :
 
 /-- The closed normalized weighted branch locus is the closure of the two axis points.
 
-`paper-p.tex` correspondence: Example 4.5 (`ex:frobenius-pinching`). -/
+`paper-p.tex` correspondence: Example 4.6 (`ex:frobenius-pinching`). -/
 theorem weightedBranchLocus_eq (h2 : (2 : k) ≠ 0) :
     Pcf.weightedBranchLocus (descendedSchemeMap k p) = closure (Set.range (axisImage k p)) := by
   rw [Pcf.weightedBranchLocus, weightedBranchPointSet_eq k p h2]

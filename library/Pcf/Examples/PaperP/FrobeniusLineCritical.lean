@@ -125,7 +125,7 @@ theorem divisor_stalk_formallyEtale_of_ne_line
 
 /-- The exact non-étale integral effective divisor locus is the invariant line.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem schemeMap_divisorNonEtaleLocus :
     Pcf.schemeDivisorNonEtaleLocus (schemeMap k p) = {lineDivisor k} := by
   ext d

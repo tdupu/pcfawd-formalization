@@ -459,6 +459,11 @@ public import Pcf.Bounding.PaperPBoundBlowupValuationIdentity
 public import Pcf.Bounding.PaperPBoundingNormalization
 public import Pcf.Bounding.PaperPStandardPieceEquation
 public import Pcf.Bounding.PaperPBoundingBranchBridge
+public import Pcf.Bounding.PaperPAllcodimMonodromyCharZero
+public import Pcf.Bounding.PaperPBlowupBranchInclusion
+public import Pcf.Bounding.PaperPCoveredReturns
+public import Pcf.Bounding.PaperPCoveredReturnsUnconditional
+public import Pcf.Bounding.PaperPCoveredReturnsCharZero
 public import Pcf.Bounding.PaperPBoundingIncidence
 public import Pcf.Bounding.PaperPBoundingCharZeroPointwise
 public import Pcf.Bounding.PaperPBoundingTameStalkTransport
@@ -562,8 +567,10 @@ public import Pcf.Examples.PaperP.WildGlobalEtale
 public import Pcf.Examples.PaperP.WildGlobalPCF
 public import Pcf.Examples.PaperP.WildLineReturn
 public import Pcf.Examples.PaperP.WildNotAllTheWayDown
+public import Pcf.Examples.PaperP.WildReturnSeparable
 public import Pcf.Examples.PaperP.WildGlobalIndex
 public import Pcf.Examples.PaperP.MonodromyLossElliptic
+public import Pcf.Examples.PaperP.MonodromyLossPhiPoints
 public import Pcf.Examples.PaperP.CharPExceptionalFibre
 public import Pcf.Examples.PaperP.CharPExceptionalBlowup
 public import Pcf.Examples.PaperP.FrobeniusPinchingDelta

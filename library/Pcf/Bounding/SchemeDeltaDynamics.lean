@@ -31,7 +31,8 @@ set_option linter.style.haveILetI false
 /-- The paper's `δ_f(D)=e_f(D)[κ(D):κ(fD)]_insep`, constructed from the
 actual stalk and residue-field maps of a scheme morphism.
 
-`paper-p.tex` correspondence: Remark 2.3 (`rem:why-normalized`). -/
+`paper-p.tex` correspondence: Definition 2.2 (`def:geometric-length`);
+see also Remark 2.4 (`rem:why-normalized`). -/
 noncomputable def schemeDivisorDelta {X Y : Scheme.{u}} (f : X ⟶ Y)
     (d : SchemeDivisorPoint X) : ℕ :=
   letI := (f.residueFieldMap d.1).hom.toAlgebra

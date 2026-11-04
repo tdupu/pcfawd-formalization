@@ -54,7 +54,7 @@ noncomputable abbrev Xs := Spec (.of (ring k p))
 
 /-- The identification of the absolute normalization of `X` with `A²`.
 
-`paper-p.tex` correspondence: Example 4.5 (`ex:frobenius-pinching`). -/
+`paper-p.tex` correspondence: Example 4.6 (`ex:frobenius-pinching`). -/
 noncomputable def normIso : Pcf.Palomar.normalization (Xs k p) ≅ Spec (.of (Plane k)) :=
   normalizationIsoCover (ring k p) (Plane k)
 
@@ -153,7 +153,7 @@ theorem lift_generic :
 
 /-- **The canonical lift of `f` to the normalization is `H(x,y) = (x², y²)`.**
 
-`paper-p.tex` correspondence: Example 4.5 (`ex:frobenius-pinching`). -/
+`paper-p.tex` correspondence: Example 4.6 (`ex:frobenius-pinching`). -/
 theorem lift_eq_canonical :
     lift k p = Pcf.schemeGlobalNormalizationMorphism (descendedSchemeMap k p) :=
   Pcf.schemeGlobalNormalizationMorphism_unique _ _ (lift_comp_normalizationMap k p)

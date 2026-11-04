@@ -86,7 +86,7 @@ local instance noAllLineSurjective : Surjective (lineSchemeMap k p) :=
 
 /-- The canonical divisor return used by the recursion is inseparable.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem canonicalLineReturn_not_isGenericallySeparable :
     ¬ Pcf.IsGenericallySeparableSchemeMap
       (Pcf.pointClosureReturnMap (schemeMap k p) (linePoint k) (schemeMap_linePoint k p)) := by
@@ -104,7 +104,7 @@ set_option maxHeartbeats 1000000 in
 -- Reducing the dependent recursive return type to the fixed line uses extra heartbeats.
 /-- The actual map fails the paper's PCF-all-the-way-down divisor predicate.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem schemeMap_not_isPCFAllDivisors :
     ¬ Pcf.IsPCFAllDivisors k (planeStructure k) (schemeMap k p) := by
   intro h

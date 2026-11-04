@@ -45,7 +45,7 @@ variable {Y : Scheme.{u}} [IsIntegral Y] (I : Y.IdealSheafData)
 /-- The normalized chart over a nonempty affine open is the base change of
 the global normalization map along the Rees chart (scoped Stacks `035K`).
 
-`paper-p.tex` correspondence: Proposition 7.7 (`prop:normalized-blowup-construction`). -/
+`paper-p.tex` correspondence: Proposition 7.5 (`prop:normalized-blowup-construction`). -/
 theorem globalNormalizedBlowup_chart_isPullback (U : Y.affineOpens)
     (hU : (U.1 : Set Y).Nonempty) :
     letI := reesProj_isIntegral_of_nonempty I hI.out U hU
@@ -106,7 +106,7 @@ theorem globalReesSourceChart_map (U : Y.affineOpens) :
 affine open `U` of `Y`, the global finite lift `f'` restricts to the affine
 normalized Rees lift of `Γ(Y, U) ⟶ Γ(X, f⁻¹U)` along `I(U)`.
 
-`paper-p.tex` correspondence: Proposition 7.7 (`prop:normalized-blowup-construction`), Definition
+`paper-p.tex` correspondence: Proposition 7.5 (`prop:normalized-blowup-construction`), Definition
 7.8 (`defn:normalized-blow-up`). -/
 theorem globalNormalizedBlowupMap_chart (U : Y.affineOpens) [Nonempty U.1] (a : I.ideal U)
     (ha : (a : Γ(Y, U.1)) ≠ 0) (hinj : Function.Injective (f.app U.1).hom) :

@@ -28,11 +28,12 @@ project:
     nu : X~ -> X (exactly one exists), the image under nu of the weighted
     post-critical set of g is finite. That set consists of the points
     g^[n+1](x), n >= 0, for codimension-one points x of X~ with
-    delta_g(x) > 1, where delta_g(x) is the stalk ramification index of the
+    epsilon_g(x) > 1, where epsilon_g(x) is the stalk ramification index of the
     maximal ideal of O_{X~,x} over O_{X~,g x} times the inseparable degree
     of the residue field extension kappa(g x) -> kappa(x). This is the
-    paper's def:pcf with the normalized critical locus of def:crit-branch,
-    with post-critical divisors counted on X.
+    paper's def:geometric-length, def:pcf and def:crit-branch, with
+    post-critical divisors counted on X. The Lean name for epsilon is
+    schemeDivisorDelta.
 
     HasPrimeToPMonodromy p f: the stalk F of X at f(eta) (eta the generic
     point) is a field, the function field L of X is a finite separable
@@ -40,7 +41,7 @@ project:
     inside an algebraic closure of L has F-dimension coprime to p
     (def:prime-to-p: separable, Galois closure of degree not divisible by p).
 
-    IsPCFAllSubvarieties f (def:pcfawd-allsubvar), required at every finite
+    IsPCFAllSubvarieties f (def:pcfawd), required at every finite
     depth d: at depth 0, f is separable and PCF, meaning generically
     separable (L separable over the stalk at f(eta) along the stalk map) and
     IsWeightedNormalizedPCF f. At depth d+1, f is separable and PCF, and for
@@ -83,12 +84,16 @@ project:
     IntermediateField.normalClosure in AlgebraicClosure L, not with a
     monodromy group. The characteristic-zero theorem is stated separately:
     no version with p = 0 in HasPrimeToPMonodromy is selected. Nothing is
-    claimed about the necessity of the monodromy hypothesis: the
-    manuscript's examples (ex:wild, ex:frobenius-pinching,
-    ex:monodromy-loss and others), Lemma lem:allsubvar-iterate, Theorem
-    thm:allsubvar-pcfawd, the normalized blow-up argument and all other
-    results of the manuscript are built by the project's main module or the
-    shared library where formalized, but are not selected statements.
+    claimed about the necessity of the monodromy hypothesis. The current
+    manuscript's examples, Lemma lem:allsubvar-iterate, Theorem
+    thm:allsubvar-pcfawd, the normalized blow-up argument and other results
+    are not selected statements, even where the shared library builds
+    related declarations. In particular, ex:periodic-curve-no-divisor has
+    no identified exact Lean counterpart, and prop:covered-returns has
+    library theorems Pcf.paperP_covered_returns_unconditional (p > 0)
+    and Pcf.paperP_covered_returns_charZero_unconditional (p = 0), which
+    are not selected statements of this entry. The present entry makes no
+    whole-manuscript formalization or author-fidelity-review claim.
   authors:
     - Taylor Dupuy
     - Thomas Tucker
@@ -105,19 +110,22 @@ sources:
   - title: "PCF all the way down: preperiodic subvarieties in any codimension, in any characteristic"
     type: paper
     authors: [Taylor Dupuy, Thomas Tucker, Zhuoran Wang]
-    identifier: "Manuscript in preparation (paper-p.tex); not yet public"
+    identifier: "Private manuscript paper-p.tex; SHA-256 d2a859406d6a02f718c9bb5a2c7a57e1f2a17a692c1f0b5e7c829eb86c220c8d; working copy 2026-11-01"
     relationship: adapts
     author_endorsement: participated
     note: >
-      Theorem thm:A, with Definitions def:prime-to-p, def:crit-branch,
-      def:pcf and def:pcfawd-allsubvar, of the positive-characteristic
+      Theorem thm:A, with Definitions def:prime-to-p,
+      def:geometric-length, def:crit-branch, def:pcf and def:pcfawd,
+      of the positive-characteristic
       manuscript by Dupuy, Tucker and Wang. The statement allows nonseparated
       schemes and endomorphisms not over the base field, and splits the
       characteristic-zero case into its own theorem. The manuscript text is
       private and is not included in this public formalization repository.
       Its full wording cannot currently be independently confirmed from a
       public source; local agent fidelity review is not a substitute for
-      public-source or author verification.
+      public-source or author verification. This entry selects the two
+      characteristic cases of Theorem A and two existence lemmas, not all
+      results of the current manuscript.
   - title: "PCF all the way down"
     type: paper
     authors: [Taylor Dupuy, Alon Levy, Thomas Tucker, Zhuoran Wang]
@@ -152,11 +160,13 @@ automation:
 review:
   status: agent-reviewed
   notes: >
-    The October 29 agent review compared the Challenge definitions with
-    paper-p.tex Theorem thm:A and Definitions def:prime-to-p,
-    def:crit-branch, def:pcf and def:pcfawd-allsubvar, and checked that the
-    bridge proves each stated predicate equivalent to the development's.
-    No human author review or Palomar review is claimed. Local build and
-    comparison outcomes, and remaining verification limitations, are
-    recorded in palomar-package.md. A full exact-commit Palomar preflight
-    and the subsequent editorial process remain separate requirements.
+    The October 29 agent review compared the Challenge definitions with an
+    earlier paper-p.tex snapshot. A 2026-11-01 local review checked the
+    revised Theorem thm:A and Definitions def:prime-to-p,
+    def:geometric-length, def:crit-branch, def:pcf and def:pcfawd against
+    the selected full types and bridge definitions. The new example and
+    covered-returns proposition are outside the selected scope. No human
+    author review or Palomar review is claimed. Current local build evidence
+    and remaining verification limits are recorded in palomar-package.md.
+    A full exact-commit Palomar preflight and the subsequent editorial
+    process remain separate requirements.

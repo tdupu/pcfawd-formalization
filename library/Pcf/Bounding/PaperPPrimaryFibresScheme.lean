@@ -11,7 +11,7 @@ public import Pcf.Bounding.PrimaryFibresScheme
 /-!
 # `lem:primary-fibres` for schemes, by the paper's argument
 
-`paper-p.tex`, Lemma `lem:primary-fibres` (live source l. 1233–1276). The repo already proves
+`paper-p.tex`, Lemma `lem:primary-fibres`. The repo already proves
 the lemma by another route (`exists_open_schemeDivisorRamificationIdx_eq_prime_pow`). Here the
 same statement is derived from the paper's own proof: on every pair of affine charts
 `U ⊆ B`, `V ⊆ q⁻¹U`, the square `A' → R'` of normalizations in `K' = K(T)` and `L' = LK'`

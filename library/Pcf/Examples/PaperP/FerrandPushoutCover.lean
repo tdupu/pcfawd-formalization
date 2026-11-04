@@ -98,7 +98,7 @@ theorem existsUnique_desc_of_cover (𝒰 : X.OpenCover)
 scheme-theoretically dominant, and over each open of a cover of `X` the base-changed square is a
 pushout, then the square `Z → X'`, `Z → Y`, `ν`, `o` is a pushout in `Scheme`.
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 theorem isPushout_of_cover (w : i ≫ ν = j ≫ o) (𝒰 : X.OpenCover)
     (L : ∀ k, LocalPushout i j ν o (𝒰.f k)) : IsPushout i j ν o := by
   refine IsPushout.of_isColimit (PushoutCocone.IsColimit.mk w

@@ -12,7 +12,7 @@ public import Pcf.Examples.PaperP.PinchedPushoutGlobal
 /-!
 # The descended map `f : X → X` of `ex:monodromy-loss` is finite
 
-For `paper-p.tex`, Example `ex:monodromy-loss` (l. 846–868): "The map `F` descends to a finite map
+For `paper-p.tex`, Example `ex:monodromy-loss`: "The map `F` descends to a finite map
 `f` of the resulting nonnormal variety `X`."
 
 * `isFinite_of_surjective_comp` (general): if `ν : Y → X` is surjective, `ν ≫ g` is finite, and
@@ -90,7 +90,7 @@ instance fX_locallyOfFiniteType : LocallyOfFiniteType (fX k i hi) := by
 
 /-- **`f : X → X` is finite.**
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 instance fX_isFinite : IsFinite (fX k i hi) := by
   haveI : IsFinite (nu k i hi ≫ fX k i hi) := by rw [nu_fX]; infer_instance
   exact FiniteCoverDescent.isFinite_of_surjective_comp (nu k i hi) (fX k i hi)

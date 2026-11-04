@@ -83,7 +83,7 @@ def powRangeSubalgebra (k A Ω : Type*) [Field k] [CommRing A] [Algebra k A] [Fi
 Divergence from Stacks: only fields are treated, and J-0 is stated in the
 basic-open form `IsGenericallyRegular`.
 
-`paper-p.tex` correspondence: Theorem 7.5 (`thm:bounding`). -/
+`paper-p.tex` correspondence: Theorem 7.4 (`thm:bounding`). -/
 @[stacks 07PJ "(1) fields; J-0 of finite-type domains"]
 theorem finiteTypeGenericRegularity (k : Type u) [Field k] : FiniteTypeGenericRegularity k := by
   intro A _ _ _ _
@@ -190,7 +190,7 @@ Divergence from Stacks: Stacks proves the J-2 property (openness of the regular
 locus for every scheme locally of finite type over the field). This declaration
 states closedness of the singular locus of `X` itself.
 
-`paper-p.tex` correspondence: Theorem 7.5 (`thm:bounding`). -/
+`paper-p.tex` correspondence: Theorem 7.4 (`thm:bounding`). -/
 @[stacks 07R5 "(1), closedness of the singular locus of X"]
 theorem isClosed_stalkSingularLocus_of_locallyOfFiniteType
     (k : Type u) [Field k] {X : AlgebraicGeometry.Scheme.{u}}
@@ -202,7 +202,7 @@ theorem isClosed_stalkSingularLocus_of_locallyOfFiniteType
 exceptional set `Σ = (B ∩ Z) ∪ (B ∩ Sing Y) ∪ Sing B` is closed and proper, and
 contains only finitely many divisor generic points.
 
-`paper-p.tex` correspondence: Theorem 7.5 (`thm:bounding`). -/
+`paper-p.tex` correspondence: Theorem 7.4 (`thm:bounding`). -/
 theorem paperPBoundingSigma_closed_proper_finite
     (k : Type u) [Field k]
     {X Y : AlgebraicGeometry.Scheme.{u}} [AlgebraicGeometry.IsIntegral X]
@@ -226,7 +226,7 @@ theorem paperPBoundingSigma_closed_proper_finite
 /-- Bounding-data form over an arbitrary field, for monodromy not divisible by `p`
 (any `p : ℕ`; `p = 0` is the characteristic-zero case).
 
-`paper-p.tex` correspondence: Theorem 7.5 (`thm:bounding`). -/
+`paper-p.tex` correspondence: Theorem 7.4 (`thm:bounding`). -/
 theorem paperPBoundingSigma_closed_proper_finite_of_primeToPMonodromy
     (p : ℕ) (k : Type u) [Field k]
     {X Y : AlgebraicGeometry.Scheme.{u}} [AlgebraicGeometry.IsIntegral X]

@@ -131,7 +131,7 @@ instance canonicalH0ToLine_isIso : IsIso (canonicalH0ToLine k) := by
 
 /-- The canonical reduced return on `H₀` is conjugate to the actual line return.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem canonicalH0Return_square (hp : 0 < p) :
     Pcf.pointClosureReturnMap (schemeMap k p c hp) (H0gen k) (schemeMap_H0gen k p c hp) ≫
         canonicalH0ToLine k =
@@ -183,7 +183,7 @@ theorem finitePointForms_comp_lineForms (t : k) :
 
 /-- The actual line return acts on `[t : 1]` by `t ↦ t^(p+1) + c`.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem lineReturnMap_finitePoint (t : k) :
     lineReturnMap k p c (finitePoint k t) = finitePoint k (returnFunction k p c t) := by
   apply ProjectiveSpectrum.ext
@@ -271,7 +271,7 @@ theorem lineReturnMap_infinity :
 
 /-- The exact normalized weighted critical points of the line return are `0` and `∞`.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem lineWeightedCriticalPointSet_eq [Fact p.Prime] [CharP k p] :
     Pcf.weightedCriticalPointSet (lineReturnMap k p c) =
       {finitePoint k 0, Pcf.Examples.PaperP.BasilicaProjectiveScheme.infinity k} := by
@@ -307,7 +307,7 @@ local instance lineReturnPrimeFieldAlgebra [CharP k p] : Algebra (ZMod p) k :=
 
 /-- For transcendental `c`, the weighted postcritical set of the line return is infinite.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem lineWeightedPostcriticalPointSet_infinite [Fact p.Prime] [CharP k p]
     (hc : Transcendental (ZMod p) c) :
     (Pcf.weightedPostcriticalPointSet (lineReturnMap k p c)).Infinite := by
@@ -387,7 +387,7 @@ local instance ambientDominant [Fact p.Prime] :
 /-- For transcendental `c`, the canonical reduced return on `H₀` is not PCF, for any
 structure morphism of the reduced divisor.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem canonicalH0Return_not_isSeparableNormalizedPCF [Fact p.Prime] [CharP k p]
     (hc : Transcendental (ZMod p) c)
     (s : (Pcf.pointClosureIdealSheaf (H0gen k)).subscheme ⟶ Spec (.of k))
@@ -413,7 +413,7 @@ set_option maxHeartbeats 1000000 in
 /-- `paper-p.tex`, Example `ex:wild`: the actual map is not PCF all the way down
 (Definition `def:pcfawd`), already at the first divisor return on `H₀`.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem schemeMap_not_isPCFAllDivisors [Fact p.Prime] [CharP k p]
     (hc : Transcendental (ZMod p) c) :
     ¬ Pcf.IsPCFAllDivisors k (structureMap k) (schemeMap k p c (Fact.out : p.Prime).pos) := by
@@ -435,7 +435,7 @@ set_option maxHeartbeats 1000000 in
 -- Reducing the dependent recursive return type to the fixed line uses extra heartbeats.
 /-- The actual map also fails the all-proper-subvarieties variant of PCF all the way down.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem schemeMap_not_isPCFAllSubvarieties [Fact p.Prime] [CharP k p]
     (hc : Transcendental (ZMod p) c) :
     ¬ Pcf.IsPCFAllSubvarieties k (structureMap k)
@@ -458,7 +458,7 @@ theorem schemeMap_not_isPCFAllSubvarieties [Fact p.Prime] [CharP k p]
 /-- `paper-p.tex`, Example `ex:wild`, final sentence: the actual map is PCF but not
 PCF all the way down.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem isSeparableNormalizedPCF_and_not_isPCFAllDivisors [Fact p.Prime] [CharP k p]
     (hc : Transcendental (ZMod p) c) :
     Pcf.IsSeparableNormalizedPCF k (structureMap k) (schemeMap k p c (Fact.out : p.Prime).pos) ∧

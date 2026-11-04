@@ -11,7 +11,7 @@ public import Pcf.Bounding.PaperPProjectiveDominant
 /-!
 # Normalized blow-up data along a proper integral closed subvariety
 
-`latex/paper-p.tex`, Definition `def:normalized-blowup-data`, starts from a
+former `latex/paper-p.tex` Definition `def:normalized-blowup-data`, starts from a
 finite surjective morphism `f : X ⟶ Y` of normal varieties and an integral
 closed subvariety `A ⊊ X`, with generic point `a`. Its image `B = f(A)` is the
 closure of `f a`; the centre on `Y` is the reduced ideal sheaf of `B`, and the
@@ -37,7 +37,7 @@ variable {X Y : Scheme.{u}}
 
 /-- The reduced centre `B = f(A)` on `Y`, for `A` the closure of `a`.
 
-`paper-p.tex` correspondence: Definition 7.6 (`def:normalized-blowup-data`). -/
+`paper-p.tex` historical locator: former Definition 7.6 (`def:normalized-blowup-data`). -/
 def blowupCentre (f : X ⟶ Y) (a : X) : Y.IdealSheafData :=
   Scheme.IdealSheafData.vanishingIdeal ⟨closure {f a}, isClosed_closure⟩
 
@@ -47,7 +47,7 @@ theorem blowupCentre_support (f : X ⟶ Y) (a : X) :
 
 /-- The support of the centre is the image `f(A)` of `A = closure {a}`.
 
-`paper-p.tex` correspondence: Definition 7.6 (`def:normalized-blowup-data`). -/
+`paper-p.tex` historical locator: former Definition 7.6 (`def:normalized-blowup-data`). -/
 theorem blowupCentre_support_eq_image (f : X ⟶ Y) [IsFinite f] (a : X) :
     ((blowupCentre f a).support : Set Y) = f '' closure {a} := by
   rw [blowupCentre_support, ← Set.image_singleton,
@@ -56,7 +56,7 @@ theorem blowupCentre_support_eq_image (f : X ⟶ Y) [IsFinite f] (a : X) :
 /-- The image of a proper integral closed subvariety under a finite morphism of
 integral schemes is proper: the centre misses the generic point.
 
-`paper-p.tex` correspondence: Definition 7.6 (`def:normalized-blowup-data`). -/
+`paper-p.tex` historical locator: former Definition 7.6 (`def:normalized-blowup-data`). -/
 theorem genericPoint_not_mem_blowupCentre [IsIntegral X] [IsIntegral Y]
     (f : X ⟶ Y) [IsFinite f] [IsDominant f] (a : X) (ha : a ≠ genericPoint X) :
     genericPoint Y ∉ (blowupCentre f a).support := by
@@ -82,7 +82,7 @@ generic point `a` of a proper integral closed subvariety `A ⊊ X`, there is a
 unique finite surjective morphism `f' : X' ⟶ Y'` of the normalized blow-ups
 with `β ∘ f' = f ∘ α`.
 
-`paper-p.tex` correspondence: Proposition 7.7 (`prop:normalized-blowup-construction`). -/
+`paper-p.tex` correspondence: Proposition 7.5 (`prop:normalized-blowup-construction`). -/
 theorem normalizedBlowupData_existsUnique [IsIntegral X] [IsIntegral Y]
     (k : Type u) [Field k] (s : Y ⟶ Spec (.of k)) [LocallyOfFiniteType s]
     (f : X ⟶ Y) [IsFinite f] [IsDominant f] (a : X) (ha : a ≠ genericPoint X) :

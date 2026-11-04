@@ -42,7 +42,7 @@ noncomputable def jacobianMatrix : Matrix Index Index (Coordinates k) :=
 omit [Fact p.Prime] in
 /-- The exact determinant displayed in the source example.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem jacobianMatrix_det : (jacobianMatrix k p c).det = x k ^ (2 * p) * z k ^ p := by
   rw [← Matrix.det_reindex_self indexEquiv.symm]
   simp [Matrix.reindex_apply, Matrix.det_fin_three,

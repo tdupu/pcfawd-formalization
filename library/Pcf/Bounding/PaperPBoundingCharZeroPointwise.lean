@@ -35,7 +35,7 @@ set_option linter.style.haveILetI false
 integral effective divisor has a formally étale stalk. This uses the actual
 finite restriction, with no chosen source point in the fiber.
 
-`paper-p.tex` correspondence: Theorem 7.5 (`thm:bounding`). -/
+`paper-p.tex` correspondence: Theorem 7.4 (`thm:bounding`). -/
 theorem paperPBoundingCharZero_at_formallyEtale
     (k : Type u) [Field k] [CharZero k]
     {X Y : Scheme.{u}} [IsIntegral X] [IsIntegral Y]
@@ -101,7 +101,7 @@ theorem paperPBoundingCharZero_at_formallyEtale
 neighborhoods of every specified point over a good target divisor point.
 Finiteness of the original restriction supplies local finite presentation.
 
-`paper-p.tex` correspondence: Theorem 7.5 (`thm:bounding`). -/
+`paper-p.tex` correspondence: Theorem 7.4 (`thm:bounding`). -/
 theorem paperPBoundingCharZero_at_etaleNeighborhood
     (k : Type u) [Field k] [CharZero k]
     {X Y : Scheme.{u}} [IsIntegral X] [IsIntegral Y]

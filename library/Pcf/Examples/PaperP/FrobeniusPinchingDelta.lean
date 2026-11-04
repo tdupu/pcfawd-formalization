@@ -351,7 +351,7 @@ theorem comparison_residue_isPurelyInseparable (q : PrimeSpectrum (Polynomial k)
 comparison `Spec k[x] → Spec k[x^p]`, equals `p` at every integral effective divisor
 (over any field `k` of characteristic `p`).
 
-`paper-p.tex` correspondence: Example 4.5 (`ex:frobenius-pinching`). -/
+`paper-p.tex` correspondence: Example 4.6 (`ex:frobenius-pinching`). -/
 theorem comparison_schemeDivisorDelta (d : Pcf.SchemeDivisorPoint (Spec (.of (Polynomial k)))) :
     Pcf.schemeDivisorDelta (comparisonSchemeMap k p) d = p := by
   haveI := axis_moduleFree k p (Fact.out : p.Prime).pos

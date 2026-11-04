@@ -49,7 +49,7 @@ theorem basilicaCoordinates_smul (t : K) (v : K × K) :
 
 /-- The basilica map on actual `K`-rational projective-line points.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 noncomputable def basilicaProjective : ℙ K (K × K) → ℙ K (K × K) :=
   Projectivization.lift
     (fun v => Projectivization.mk K (basilicaCoordinates K v.1)
@@ -89,7 +89,7 @@ theorem basilica_minusOne_to_zero :
 
 /-- The point at infinity is fixed.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem basilica_infinity_fixed :
     basilicaProjective K (basilicaInfinity K) = basilicaInfinity K := by
   simp [basilicaInfinity, basilicaCoordinates]
@@ -107,7 +107,7 @@ theorem basilica_zero_ne_minusOne : basilicaZero K ≠ basilicaMinusOne K := by
 the projective rational-point map. Identification as critical requires
 the scheme-level Jacobian criterion.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem basilica_zero_period_two :
     (basilicaProjective K)^[2] (basilicaZero K) = basilicaZero K ∧
       basilicaProjective K (basilicaZero K) ≠ basilicaZero K := by
@@ -135,7 +135,7 @@ noncomputable def basilicaJacobian : Matrix (Fin 2) (Fin 2) (MvPolynomial (Fin 2
 identifying its zero locus with the critical scheme locus is the
 separate projective étaleness assertion in Lemma `lem:jacobian`.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem basilicaJacobian_det :
     (basilicaJacobian K).det =
       (4 : MvPolynomial (Fin 2) K) * X 0 * X 1 := by

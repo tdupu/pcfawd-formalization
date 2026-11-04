@@ -206,7 +206,7 @@ include hi in
 /-- **The return identity** of `ex:monodromy-loss` as an equality of scheme morphisms
 `E ⟶ ℙ¹`: `y ∘ φ² = g ∘ y`, with `g(y) = -i (y⁴ + 1)/y³`.
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 theorem yMap_comp_schemeMap :
     yMap k ≫ MonodromyLossReturn.schemeMap k i hi = phi k i hi ≫ phi k i hi ≫ yMap k := by
   refine ext_of_isDominant

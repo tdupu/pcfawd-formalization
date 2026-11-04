@@ -300,7 +300,7 @@ theorem infinityRestriction_finite : IsFinite (infinityRestriction k) := by
 
 /-- The actual projective basilica morphism is finite over every field.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem global_schemeMap_finite : IsFinite (schemeMap k) := by
   apply (IsZariskiLocalAtTarget.iff_of_iSup_eq_top (P := @IsFinite)
     (fun i : Index => AlgebraicGeometry.Proj.basicOpen (grading k) (X i))

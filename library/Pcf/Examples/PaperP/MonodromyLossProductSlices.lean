@@ -144,7 +144,7 @@ theorem bigFSq_slice0_isPullback :
 /-- **The restriction `F²|_{E×{0}}`**: it is the base change `φ²` of `F²` along the closed
 immersion `E × {0} ↪ E ×ₖ ℙ¹`, finite, of generic degree 4, with prime-to-3 monodromy.
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 theorem bigFSq_restrict_zero :
     IsClosedImmersion (slice0 k) ∧
     IsPullback (phiSq k i hi) (slice0 k) (slice0 k) (bigF k i hi ≫ bigF k i hi) ∧

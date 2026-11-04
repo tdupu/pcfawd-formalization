@@ -200,7 +200,7 @@ theorem schemeMap_sourceOpen_etale : Etale ((sourceOpen k).ι ≫ schemeMap k p)
 
 /-- The actual ambient morphism is étale at every scheme point off `V(v)`.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem schemeMap_isStacksEtaleAt_off_line
     (q : Spec (.of (Plane k))) (hq : v k ∉ q.asIdeal) :
     Pcf.Stacks.IsStacksEtaleAt (schemeMap k p) q := by
@@ -231,7 +231,7 @@ theorem schemeMap_stalk_formallyEtale_off_line
 
 /-- The actual ambient map is generically separable.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem schemeMap_isGenericallySeparable : Pcf.IsGenericallySeparableSchemeMap (schemeMap k p) := by
   apply Pcf.isGenericallySeparableSchemeMap_of_formallyEtale_generic
   apply schemeMap_stalk_formallyEtale_off_line
@@ -245,7 +245,7 @@ noncomputable def jacobianMatrix : Matrix (Fin 2) (Fin 2) (Plane k) :=
 omit [Fact p.Prime] in
 /-- The exact affine Jacobian determinant in the source example is `v`.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem jacobianMatrix_det : (jacobianMatrix k p).det = v k := by
   simp [jacobianMatrix, Matrix.det_fin_two, coordinateMap, u, v,
     CharP.cast_eq_zero]

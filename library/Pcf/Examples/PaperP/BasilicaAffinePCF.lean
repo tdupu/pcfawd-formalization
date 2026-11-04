@@ -98,7 +98,7 @@ theorem closedPoint_isClosed (a : k) : IsClosed ({closedPoint k a} : Set (Spec (
 
 /-- The manuscript's closed weighted critical locus is the origin.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem weightedCriticalLocus_eq_zero :
     Pcf.weightedCriticalLocus (schemeMap k) = {closedPoint k 0} := by
   rw [Pcf.weightedCriticalLocus, weightedCriticalPointSet_eq_zero,
@@ -106,7 +106,7 @@ theorem weightedCriticalLocus_eq_zero :
 
 /-- The manuscript's closed weighted branch locus is `-1`.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem weightedBranchLocus_eq_minusOne :
     Pcf.weightedBranchLocus (schemeMap k) = {closedPoint k (-1)} := by
   rw [Pcf.weightedBranchLocus, weightedBranchPointSet_eq_minusOne,
@@ -124,7 +124,7 @@ theorem pair_forward_invariant (p : Spec (.of k[X]))
 
 /-- The actual weighted postcritical scheme-point set is exactly `{0,-1}`.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem weightedPostcriticalPointSet_eq_pair :
     Pcf.weightedPostcriticalPointSet (schemeMap k) =
       {closedPoint k 0, closedPoint k (-1)} := by
@@ -152,7 +152,7 @@ local instance structureMap_finiteType : LocallyOfFiniteType (structureMap k) :=
 
 /-- The finite affine basilica map satisfies the manuscript's normalized PCF predicate.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem isWeightedNormalizedPCF :
     Pcf.IsWeightedNormalizedPCFDownstairs k (structureMap k) (schemeMap k) := by
   apply (Pcf.isWeightedNormalizedPCFDownstairs_iff_postcriticalPointSet_finite

@@ -11,7 +11,7 @@ public import Pcf.Examples.PaperP.MonodromyLossReturnStatement
 /-!
 # `ex:monodromy-loss`, sentence by sentence
 
-For `paper-p.tex`, Example `ex:monodromy-loss` (l. 846–868), as one bundled statement
+For `paper-p.tex`, Example `ex:monodromy-loss`, as one bundled statement
 (`monodromyLoss_source_statement`):
 
 1. `E : y² = x³ - x` over `k` (char 3, `i² = -1`) is separated and of finite type over `k`;
@@ -47,7 +47,7 @@ variable (k : Type u) [Field k] [CharP k 3] (i : k) (hi : i ^ 2 = -1)
 
 /-- **`ex:monodromy-loss`, bundled.**
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 theorem monodromyLoss_source_statement :
     -- (1) the curve and `φ`
     (LocallyOfFiniteType (toSpec k) ∧ QuasiCompact (toSpec k) ∧ IsSeparated (toSpec k)) ∧

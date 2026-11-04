@@ -54,12 +54,12 @@ noncomputable def schemeMap : Spec (.of k[X]) ⟶ Spec (.of k[X]) :=
   Spec.map (CommRingCat.ofHom (coordinateMap k).toRingHom)
 /-- The actual affine-line scheme morphism is finite.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem schemeMap_finite : IsFinite (schemeMap k) :=
   (IsFinite.SpecMap_iff _).mpr (coordinateMap_finite k)
 /-- Every scheme point of the target has a preimage.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem schemeMap_surjective : Surjective (schemeMap k) := by
   rw [surjective_iff]
   exact (coordinateMap_finite k).to_isIntegral.comap_surjective (coordinateMap_injective k)
@@ -101,7 +101,7 @@ theorem closedPoint_injective : Function.Injective (closedPoint k) := by
 
 /-- The scheme point `0` has exact period two.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem zero_exact_period_two :
     (schemeMap k)^[2] (closedPoint k 0) = closedPoint k 0 ∧
     schemeMap k (closedPoint k 0) ≠ closedPoint k 0 := by

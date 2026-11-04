@@ -13,7 +13,7 @@ public import Pcf.Bounding.PrimeToPMonodromyOpenSquare
 /-!
 # The normalization of `X` is `E ×ₖ ℙ¹`, and the normalization of `f` is `F`
 
-For `paper-p.tex`, Example `ex:monodromy-loss` (l. 846–868): "The map `F` descends to a finite map
+For `paper-p.tex`, Example `ex:monodromy-loss`: "The map `F` descends to a finite map
 `f` of the resulting nonnormal variety `X`. Its normalization is `F`, which is PCF with prime-to-3
 monodromy" (the transfer to `f`).
 
@@ -74,7 +74,7 @@ variable (k : Type u) [Field k] [CharP k 3] (i : k) (hi : i ^ 2 = -1)
 
 /-- **The normalization of `X` is `E ×ₖ ℙ¹`.**
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 noncomputable def normalizationIso : Pcf.Palomar.normalization (X k i hi) ≅ EP1 k :=
   normalizationIsoOfBirational (nu k i hi)
 
@@ -123,7 +123,7 @@ theorem isNormalizationLift_F : Pcf.Palomar.IsNormalizationLift (fX k i hi) (Fti
 
 /-- **`F` is the canonical normalization lift of `f`.**
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 theorem normalizationLift_eq :
     Pcf.schemeGlobalNormalizationLift (fX k i hi) = Ftilde k i hi :=
   Pcf.Palomar.isNormalizationLift_unique _ (Pcf.Palomar.isNormalizationLift_lift _)
@@ -138,7 +138,7 @@ theorem fX_isNormalizedPCF : Pcf.Palomar.IsNormalizedPCF (fX k i hi) := by
 
 /-- **`f` has prime-to-3 monodromy**, transported from `F` along `ν ∘ F = f ∘ ν`.
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 theorem fX_isPrimeToThreeMonodromy : Pcf.IsPrimeToPMonodromyMap 3 (fX k i hi) := by
   have hF : (bigF k i hi) (genericPoint (EP1 k)) = genericPoint (EP1 k) :=
     Pcf.map_genericPoint_eq_of_isDominant _

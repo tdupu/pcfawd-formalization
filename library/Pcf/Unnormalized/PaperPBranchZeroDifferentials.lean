@@ -11,7 +11,7 @@ public import Pcf.Stacks.Purity.Tag0BMBSchemeAPI
 /-!
 # `branch₀` as the image of the support of `Ω`
 
-`paper-p.tex`, prose after `lem:branch-crit` (l. 2144–2147):
+`paper-p.tex`, prose after `lem:branch-crit`:
 
 > By [Stacks 02GF (3)], the set of points at which `g` is not unramified is the support of
 > `Ω_{A/B}`, so `branch₀(g)` is the union of the integral effective divisors contained in the

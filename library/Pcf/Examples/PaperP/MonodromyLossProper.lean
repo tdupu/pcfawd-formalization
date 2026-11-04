@@ -259,7 +259,7 @@ instance toSpec_universallyClosed : UniversallyClosed (toSpec k) :=
 
 /-- **`E` is proper over `k`.**
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 instance toSpec_isProper : IsProper (toSpec k) where
 
 variable [CharP k 3] (i : k) (hi : i ^ 2 = -1)

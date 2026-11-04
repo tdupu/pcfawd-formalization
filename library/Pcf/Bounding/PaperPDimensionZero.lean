@@ -13,11 +13,13 @@ public import Pcf.Bounding.PaperPIteration
 /-!
 # The dimension-zero clause of PCF all the way down
 
-The first clause of `paper-p.tex`, Definition `def:pcfawd`, declares the
-separable finite self-map of a zero-dimensional variety automatically PCF.
+The first clause of `paper-p.tex`, Definition `def:pcfawd`, declares a
+zero-dimensional map PCF all the way down exactly when it is separable.
 A zero-dimensional integral variety has no codimension-one point, hence no
 weighted branch divisor point or postcritical divisor orbit. This makes the
-base case of the depth-indexed Lean recursion match the source convention.
+base case of the depth-indexed Lean recursion compatible with the source.
+The divisor-only recursion below is a consequence of the source's
+all-subvariety recursion, not its definition.
 -/
 
 @[expose] public section
@@ -70,8 +72,8 @@ theorem isSeparableNormalizedPCF_of_topologicalKrullDim_zero
       cases hy
   simp [weightedPostcriticalPointSet, hbranch]
 
-/-- The full divisor recursion is automatic in dimension zero for a
-generically separable finite self-map, as required by `def:pcfawd`.
+/-- The divisor recursion is automatic in dimension zero for a
+generically separable finite self-map, as a consequence of `def:pcfawd`.
 
 `paper-p.tex` correspondence: Definition 3.3 (`def:pcfawd`). -/
 theorem isPCFAllDivisors_of_topologicalKrullDim_zero
@@ -92,12 +94,12 @@ theorem isPCFAllDivisors_of_topologicalKrullDim_zero
   | succ d =>
       exact ⟨hpcf, fun C _ _ _ _ => hnone.false C |>.elim⟩
 
-/-- The manuscript's recursion through `d` dimensional layers, with its
-dimension-zero clause stated as `True`. The index counts remaining layers;
+/-- A divisor-only recursion through `d` layers, with its
+base clause stated as `True`. The index counts remaining layers;
 actual dimension decrease along divisor returns is proved by
 `SchemeDivisorFlag.length_le_topologicalKrullDim`.
 
-`paper-p.tex` correspondence: Definition 3.3 (`def:pcfawd`). -/
+This is weaker than `paper-p.tex`, Definition 3.3 (`def:pcfawd`). -/
 def IsPCFAllDivisorsWithTrivialBase
     (k : Type u) [Field k]
     (d : ℕ) {X : Scheme.{u}}
@@ -114,7 +116,7 @@ def IsPCFAllDivisorsWithTrivialBase
             ((pointClosureIdealSheaf (schemePointIterate f r C.1)).subschemeι ≫ s)
             (eventuallyPeriodicPointReturn f r p C.1 hperiodic)
 
-/-- Shifting by one layer identifies the manuscript's trivial-base recursion
+/-- Shifting by one layer identifies this divisor-only trivial-base recursion
 with the existing depth-indexed Lean predicate. -/
 theorem isPCFAllDivisorsWithTrivialBase_succ_iff
     (k : Type u) [Field k] (d : ℕ) :
@@ -156,7 +158,7 @@ theorem isPCFAllDivisorsWithTrivialBase_succ_iff
 /-- Quantifying over every finite recursive depth makes the two base-case
 conventions equivalent.
 
-`paper-p.tex` correspondence: Definition 3.3 (`def:pcfawd`). -/
+This concerns the divisorial consequence of `def:pcfawd`. -/
 theorem isPCFAllDivisors_iff_trivialBase
     (k : Type u) [Field k]
     {X : Scheme.{u}} [IsIntegral X] [IsLocallyNoetherian X] [NoetherianSpace X]
@@ -173,11 +175,11 @@ theorem isPCFAllDivisors_iff_trivialBase
   · intro h d
     exact (isPCFAllDivisorsWithTrivialBase_succ_iff k d s f).1 (h (d + 1))
 
-/-- The all-depth predicate obeys the defining recursive equation of
-`paper-p.tex`, Definition `def:pcfawd`, on every positive-dimensional
-variety; the separate zero-dimensional theorem above handles its base.
+/-- The all-depth divisorial predicate obeys its recursive equation on every
+positive-dimensional variety; the separate zero-dimensional theorem handles
+its base. This is weaker than `paper-p.tex`, Definition `def:pcfawd`.
 
-`paper-p.tex` correspondence: Definition 3.3 (`def:pcfawd`). -/
+`paper-p.tex` consequence: Definition 3.3 (`def:pcfawd`). -/
 theorem isPCFAllDivisors_iff
     (k : Type u) [Field k]
     {X : Scheme.{u}} [IsIntegral X] [IsLocallyNoetherian X] [NoetherianSpace X]

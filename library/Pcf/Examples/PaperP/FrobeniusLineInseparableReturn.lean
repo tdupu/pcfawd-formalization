@@ -44,7 +44,7 @@ local instance returnSurjective : Surjective (lineSchemeMap k p) :=
 
 /-- The actual affine-line scheme restriction is not generically separable.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem lineSchemeMap_not_isGenericallySeparable :
     ¬ Pcf.IsGenericallySeparableSchemeMap (lineSchemeMap k p) := by
   intro hsep

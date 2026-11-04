@@ -56,7 +56,7 @@ omit [CharP k p] in
 omit [CharP k p] in
 /-- The two residue-field models give the same actual pullback.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem lineResidueMap_conjugation :
     (lineFunctionFieldMap k p).toRingHom.comp (lineResidueEquiv k).toRingHom =
       (lineResidueEquiv k).toRingHom.comp (lineResidueMap k p).toRingHom := by
@@ -75,7 +75,7 @@ theorem lineResidueMap_conjugation :
 
 /-- The actual residue extension along the invariant divisor is not separable.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem lineResidueMap_not_isSeparable :
     letI := (lineResidueMap k p).toRingHom.toAlgebra
     ¬ Algebra.IsSeparable (lineIdeal k).ResidueField (lineIdeal k).ResidueField := by
@@ -89,7 +89,7 @@ theorem lineResidueMap_not_isSeparable :
 
 /-- The actual residue extension along the invariant divisor is purely inseparable.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem lineResidueMap_isPurelyInseparable :
     letI := (lineResidueMap k p).toRingHom.toAlgebra
     IsPurelyInseparable (lineIdeal k).ResidueField (lineIdeal k).ResidueField := by

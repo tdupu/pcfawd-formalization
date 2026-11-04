@@ -155,7 +155,7 @@ scheme, `g = f_V : V → U` finite with `V` integral and normal, and suppose the
 `W` nonempty.  Then every point of `U` is in the image of an étale `ρ : U' = Spec R → U` with
 `B_U ×_U U' = V(a)` and `V ×_U U' ≅ ∐_i Spec R[z_i]/(z_i^{e_i} - u_i a)`.
 
-`paper-p.tex` correspondence: Theorem 7.5 (`thm:bounding`). -/
+`paper-p.tex` correspondence: Theorem 7.4 (`thm:bounding`). -/
 theorem boundingStep2_rootCoverAlong_of_normal {U : Scheme.{u}} [IsLocallyNoetherian U]
     {D : U.IdealSheafData} (hD : IsEffectiveCartier D) (hDreg : IsRegularScheme D.subscheme)
     (g : V ⟶ U) [IsFinite g] [Nonempty (g ⁻¹ᵁ complementOpen D)]

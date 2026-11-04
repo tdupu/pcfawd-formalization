@@ -11,7 +11,7 @@ public import Pcf.Examples.PaperP.NormalizationOfBirationalCover
 /-!
 # `ν : E ×ₖ ℙ¹ → X` is birational (`ex:monodromy-loss`)
 
-For `paper-p.tex`, Example `ex:monodromy-loss` (l. 846–868). `ν` is an open immersion on
+For `paper-p.tex`, Example `ex:monodromy-loss`. `ν` is an open immersion on
 `E × 𝔾ₘ` (`TwoChartPinchUnits.wX_isOpenImmersion`), which contains the generic point of
 `E ×ₖ ℙ¹`.
 

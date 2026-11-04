@@ -71,7 +71,7 @@ noncomputable def schemeDivisorRamificationIdx {X Y : Scheme.{u}} (f : X ⟶ Y)
 a DVR. Thus the stalk length invariant is taken on precisely the local rings
 used for divisorial ramification.
 
-`paper-p.tex` correspondence: Remark 2.3 (`rem:why-normalized`). -/
+`paper-p.tex` correspondence: Remark 2.4 (`rem:why-normalized`). -/
 theorem SchemeDivisorPoint.stalk_isDiscreteValuationRing
     {X : Scheme.{u}} [IsIntegral X] [IsLocallyNoetherian X] [IsNormalScheme X]
     (x : SchemeDivisorPoint X) : IsDiscreteValuationRing (X.presheaf.stalk x.1) := by

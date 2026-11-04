@@ -11,7 +11,7 @@ public import Pcf.Bounding.PaperPDimensionZeroKMorphism
 public import Pcf.Bounding.PcfAllTheWayDownScheme
 
 /-!
-# The dimension drops by one along a divisor (`paper-p.tex`, l. 554–555)
+# The dimension drops by one along an integral effective divisor
 
 An integral scheme locally of finite type over a field has the dimension of
 each of its nonempty affine opens (closed points are dense and all have the
@@ -102,10 +102,11 @@ theorem topologicalKrullDim_eq_ringKrullDim_of_isAffineOpen
     exact hxle
   · exact le_iSup_of_le w hw.ge
 
-/-- **`paper-p.tex`, l. 554–555.** For an integral scheme `X` locally of
+/-- For an integral scheme `X` locally of
 finite type over a field and a codimension-one point `y`, the reduced closure
 `B` of `y` satisfies `dim B + 1 = dim X`: the dimension drops by exactly one
-at each step of the recursion in `def:pcfawd`. -/
+for codimension-one steps. The current `def:pcfawd` allows every proper
+integral closed subvariety, whose codimension may exceed one. -/
 theorem topologicalKrullDim_pointClosure_add_one_eq
     (k : Type u) [Field k] {X : Scheme.{u}} [IsIntegral X]
     (s : X ⟶ Spec (.of k)) [LocallyOfFiniteType s]
@@ -137,11 +138,11 @@ theorem topologicalKrullDim_pointClosure_add_one_eq
   rw [hB, hX, hiso]
   exact ringKrullDim_quotient_add_one_of_height_eq_one k Γ(X, V) _ hht
 
-/-- The recursion of `def:pcfawd` lowers the dimension by exactly one: the
-return of `f^p` on `B = f^r(A)`, for an integral effective divisor `A`, lives
-on a scheme of dimension `dim X - 1`.
+/-- The divisorial special case of `def:pcfawd` lowers dimension by exactly
+one: the return of `f^p` on `B = f^r(A)`, for an integral effective divisor
+`A`, lives on a scheme of dimension `dim X - 1`.
 
-`paper-p.tex` correspondence: Definition 3.3 (`def:pcfawd`). -/
+General proper subvarieties only require a strict dimension drop. -/
 theorem topologicalKrullDim_divisorReturn_add_one_eq
     (k : Type u) [Field k] {X : Scheme.{u}} [IsIntegral X]
     (s : X ⟶ Spec (.of k)) [LocallyOfFiniteType s]

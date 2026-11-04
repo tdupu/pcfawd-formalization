@@ -12,7 +12,7 @@ public import Pcf.Bounding.GlobalNormalizationIteration
 /-!
 # Recursive PCF on all integral closed subvarieties
 
-This is `latex/paper-p.tex`, Definition `def:pcfawd-allsubvar`, expressed by
+This is `latex/paper-p.tex`, Definition `def:pcfawd`, expressed by
 finite-depth approximations and then universally quantified over every depth.
 An integral closed subvariety is represented by the generic point of its
 *original reduced closure*. Every recursive return is the actual morphism
@@ -51,12 +51,12 @@ def IsSeparableNormalizedPCF
   ∃ hsep : IsGenericallySeparable f,
     (schemeGlobalNormalizationNonEtaleDynamicsOfFiniteType k s f hsep).IsNonEtaleBranchPCF
 
-/-- `paper-p.tex`, Definition `def:pcfawd-allsubvar`, through `d` recursive
+/-- `paper-p.tex`, Definition `def:pcfawd`, through `d` recursive
 proper-subvariety returns. At depth zero this is exactly separability and PCF.
 Each successor step uses every actual proper integral reduced point closure,
 all preperiods, and every positive return time.
 
-`paper-p.tex` correspondence: Definition 9.2 (`def:pcfawd-allsubvar`). -/
+`paper-p.tex` correspondence: Definition 3.3 (`def:pcfawd`). -/
 def IsPCFAllSubvarietiesAtDepth
     (k : Type u) [Field k]
     (d : ℕ) {X : Scheme.{u}}
@@ -76,7 +76,7 @@ def IsPCFAllSubvarietiesAtDepth
 /-- Full recursive PCF on every finite chain of proper integral closed
 subvarieties, with returns on the original reduced schemes.
 
-`paper-p.tex` correspondence: Definition 9.2 (`def:pcfawd-allsubvar`). -/
+`paper-p.tex` correspondence: Definition 3.3 (`def:pcfawd`). -/
 def IsPCFAllSubvarieties
     (k : Type u) [Field k]
     {X : Scheme.{u}} (s : X ⟶ Spec (.of k)) [LocallyOfFiniteType s]
@@ -96,7 +96,7 @@ theorem IsPCFAllSubvarieties.root
 
 /-- A return on any proper eventually periodic integral closed subvariety
 inherits the full recursive property. This is the defining recursion of
-`def:pcfawd-allsubvar` as an elimination theorem. -/
+`def:pcfawd` as an elimination theorem. -/
 theorem IsPCFAllSubvarieties.return
     (k : Type u) [Field k]
     {X : Scheme.{u}} (s : X ⟶ Spec (.of k)) [LocallyOfFiniteType s]
@@ -112,10 +112,10 @@ theorem IsPCFAllSubvarieties.return
   exact (h (d + 1)).2 C r p hp hperiodic
 
 /-- The full depth-indexed predicate satisfies the recursive equation in
-`paper-p.tex`, Definition `def:pcfawd-allsubvar`: root separability and PCF,
+`paper-p.tex`, Definition `def:pcfawd`: root separability and PCF,
 together with the same property for every actual proper-subvariety return.
 
-`paper-p.tex` correspondence: Definition 9.2 (`def:pcfawd-allsubvar`). -/
+`paper-p.tex` correspondence: Definition 3.3 (`def:pcfawd`). -/
 theorem isPCFAllSubvarieties_iff
     (k : Type u) [Field k]
     {X : Scheme.{u}} (s : X ⟶ Spec (.of k)) [LocallyOfFiniteType s]

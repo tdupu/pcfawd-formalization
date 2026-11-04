@@ -81,7 +81,7 @@ local instance indexSurjective : Surjective (schemeMap k p) :=
 
 /-- Every integral effective divisor of the actual scheme map has index one.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem schemeMap_divisorRamificationIdx_eq_one
     (d : Pcf.SchemeDivisorPoint (Spec (.of (Plane k)))) :
     Pcf.schemeDivisorRamificationIdx (schemeMap k p) d = 1 := by
@@ -94,7 +94,7 @@ theorem schemeMap_divisorRamificationIdx_eq_one
 
 /-- The index-only critical integral effective divisor locus is empty.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem schemeMap_indexCritical_empty :
     {d : Pcf.SchemeDivisorPoint (Spec (.of (Plane k))) |
       1 < Pcf.schemeDivisorRamificationIdx (schemeMap k p) d} = ∅ := by

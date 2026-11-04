@@ -194,7 +194,7 @@ image in `𝒪_{\widetilde A, D₁}`, and `t₁` is a uniformizer at `D₁`.  Th
 `e = e(D₁/\tilde D)` (Mathlib's `Ideal.ramificationIdx`),
 `v_F(q^* t) = v_{F''}(\tilde α^* \tilde g^* t) = e · v_{F''}(\tilde α^* t₁)`.
 
-`paper-p.tex` correspondence: Proposition 7.11 (`prop:bound-blowup`). -/
+`paper-p.tex` correspondence: Proposition 7.7 (`prop:bound-blowup`). -/
 theorem boundBlowup_valuation_identity_of_etale {X A' B' B At Bt : Scheme.{u}}
     (ν : X ⟶ A') (f' : A' ⟶ B') [LocallyOfFiniteType f'] (q : B' ⟶ B) (α : X ⟶ At)
     (g : At ⟶ Bt) (νB : Bt ⟶ B) (hcomm : (ν ≫ f') ≫ q = α ≫ (g ≫ νB)) (x : X)

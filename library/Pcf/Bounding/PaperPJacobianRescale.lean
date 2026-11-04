@@ -11,7 +11,7 @@ public import Pcf.Bounding.PaperPJacobianEuler
 /-!
 # The homogeneous Jacobian under a common scalar rescaling
 
-`paper-p.tex`, prose before `lem:jacobian` (l. 601–602): the polynomial
+`paper-p.tex`, prose before `lem:jacobian`: the polynomial
 `J(F_0, …, F_N)` depends on the chosen presentation of the forms, but its nonvanishing
 locus does not change under a common nonzero scalar rescaling `F_i ↦ c F_i`.
 Indeed `J(c F) = c^(N+1) J(F)`, and `c^(N+1)` is a unit.

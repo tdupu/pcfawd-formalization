@@ -228,7 +228,7 @@ theorem f_isPrimeToPMonodromyMap (h2 : (2 : k) ≠ 0) (hp2 : p ≠ 2) :
 
 /-- The manuscript's monodromy predicate for `f`, in characteristic `p ≥ 5`.
 
-`paper-p.tex` correspondence: Example 4.5 (`ex:frobenius-pinching`). -/
+`paper-p.tex` correspondence: Example 4.6 (`ex:frobenius-pinching`). -/
 theorem f_isPaperPMonodromyNotDivisibleBy [CharP k p] (hp : 5 ≤ p) :
     Pcf.IsPaperPMonodromyNotDivisibleBy p (descendedSchemeMap k p) :=
   (Pcf.isPaperPMonodromyNotDivisibleBy_iff_of_prime p _).mpr
@@ -238,7 +238,7 @@ theorem f_isPaperPMonodromyNotDivisibleBy [CharP k p] (hp : 5 ≤ p) :
 descended map `f` on the pinched surface is PCF (separable normalized weighted PCF) with
 monodromy not divisible by `p`.
 
-`paper-p.tex` correspondence: Example 4.5 (`ex:frobenius-pinching`). -/
+`paper-p.tex` correspondence: Example 4.6 (`ex:frobenius-pinching`). -/
 theorem f_isPCF_with_monodromy_not_divisible [CharP k p] (hp : 5 ≤ p) :
     Pcf.IsSeparableNormalizedPCF k (structureMap k p) (descendedSchemeMap k p) ∧
       Pcf.IsPaperPMonodromyNotDivisibleBy p (descendedSchemeMap k p) :=

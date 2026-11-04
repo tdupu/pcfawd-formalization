@@ -32,7 +32,7 @@ variable (k : Type*) [Field k] (p : ℕ) (c : k)
 
 /-- The actual global wild-example scheme morphism is finite.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem schemeMap_finite (hp : 0 < p) : IsFinite (schemeMap k p c hp) := by
   unfold schemeMap
   infer_instance
@@ -44,7 +44,7 @@ theorem schemeMap_dominant (hp : 0 < p) : IsDominant (schemeMap k p c hp) := by
 
 /-- The actual global wild-example scheme morphism is surjective on all scheme points.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem schemeMap_surjective (hp : 0 < p) : Surjective (schemeMap k p c hp) := by
   letI := schemeMap_finite k p c hp
   letI := schemeMap_dominant k p c hp
@@ -56,7 +56,7 @@ variable [Fact p.Prime] [CharP k p]
 
 /-- The exact actual global étale locus in the source characteristic.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem schemeMap_etaleAt_iff (q : Proj (grading k)) :
     Pcf.Stacks.IsStacksEtaleAt (schemeMap k p c (Fact.out : p.Prime).pos) q ↔
       x k ∉ q.asHomogeneousIdeal ∧ z k ∉ q.asHomogeneousIdeal := by
@@ -69,7 +69,7 @@ theorem schemeMap_etaleAt_iff (q : Proj (grading k)) :
 
 /-- The actual full non-étale stalk locus is the union of the two coordinate lines.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem schemeMap_nonEtaleLocus_eq :
     Pcf.schemeNonEtaleLocus (schemeMap k p c (Fact.out : p.Prime).pos) = H0 k ∪ H2 k := by
   unfold schemeMap

@@ -11,7 +11,7 @@ public import Pcf.Bounding.PaperPRestriction
 /-!
 # Bounding data
 
-`paper-p.tex`, Definition `def:bounding-data`: a finite surjective morphism
+former `paper-p.tex` Definition `def:bounding-data`: a finite surjective morphism
 `f : X → Y` of normal varieties, an integral effective divisor `A ⊆ X`, its
 image `B = f(A)`, the restriction `g = f|_A : A → B` of `lem:restriction`, and
 the union `Z` of the components of `branch(f)` other than `B`.
@@ -32,13 +32,13 @@ namespace Pcf
 universe u
 noncomputable section
 
-/-- `paper-p.tex`, Definition `def:bounding-data`. The data are a finite
+/-- former `paper-p.tex` Definition `def:bounding-data`. The data are a finite
 surjective morphism `f : X → Y` of normal varieties over `k` and an integral
 effective divisor `A` of `X`; the remaining fields `B`, `g`, `Z` are the
 derived declarations below. A variety is an integral, Noetherian scheme
 locally of finite type over `k`.
 
-`paper-p.tex` correspondence: Definition 7.4 (`def:bounding-data`). -/
+`paper-p.tex` historical locator: former Definition 7.4 (`def:bounding-data`). -/
 structure PaperPBoundingData (k : Type u) [Field k] where
   /-- The source variety. -/
   X : Scheme.{u}
@@ -80,7 +80,7 @@ instance : IsFinite (Palomar.normalizationMap D.Y) :=
 
 /-- The image divisor `B = f(A)`.
 
-`paper-p.tex` correspondence: Definition 7.4 (`def:bounding-data`). -/
+`paper-p.tex` historical locator: former Definition 7.4 (`def:bounding-data`). -/
 def B : SchemeDivisorPoint D.Y := D.A.mapFiniteDominantNormal D.f
 
 /-- The restriction `g = f|_A : A → B` between the reduced point closures. -/

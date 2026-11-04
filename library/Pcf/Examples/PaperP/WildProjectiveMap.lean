@@ -118,7 +118,7 @@ theorem forms_cover (hp : 0 < p) : Pcf.PaperPFormsCoverProjective (forms k p c) 
 
 /-- The actual global projective scheme morphism defined by the source formulas.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 noncomputable def schemeMap (hp : 0 < p) : Proj (grading k) ⟶ Proj (grading k) :=
   Pcf.paperPFormsProjectiveSchemeMap (forms k p c) (p + 1) (by omega)
     (forms_homogeneous k p c) (forms_cover k p c hp)

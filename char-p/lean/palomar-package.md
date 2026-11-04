@@ -3,6 +3,10 @@
 Prepared 2026-10-29 for project path `char-p/lean`, modelled on the
 characteristic-zero package in `char-zero/lean`. Its preflight workflow is
 `.github/workflows/palomar-preflight-char-p.yml` (request id `pcharppre001`).
+The statement and source-scope account was refreshed on 2026-11-01 against
+the private `pcf/latex/paper-p.tex` working copy (SHA-256
+`d2a859406d6a02f718c9bb5a2c7a57e1f2a17a692c1f0b5e7c829eb86c220c8d`); the source digest is
+recorded in the target-specific metadata. The October 29 build and review receipts remain historical.
 No submission or registration has occurred, and none is claimed by this file.
 Preparing this package and submitting it are separate acts; submission needs
 its own explicit authorization.
@@ -87,9 +91,13 @@ scheme hypotheses:
 
 ## Fidelity against `paper-p.tex`
 
-Checked against `latex/paper-p.tex` in the `pcf` repository: Theorem `thm:A`
-and Definitions `def:prime-to-p`, `def:crit-branch`, `def:pcf`,
-`def:pcfawd-allsubvar`.
+The current source comparison is against private `pcf/latex/paper-p.tex`,
+Theorem `thm:A` and Definitions `def:prime-to-p`,
+`def:geometric-length`, `def:crit-branch`, `def:pcf`, and `def:pcfawd`.
+The source digest and current local verification are in the 2026-11-01
+alignment audit in the authors' private working repository. The older October 29 comparison did not
+cover the source's subsequent changes. The selected statement is still the
+two-case headline Theorem A; the current manuscript is not selected in full.
 
 - **Variety and map.** The paper has a variety `X` over `k` and `f` finite and
   surjective. Lean asks for an integral, locally Noetherian scheme with
@@ -99,7 +107,8 @@ and Definitions `def:prime-to-p`, `def:crit-branch`, `def:pcf`,
   statement is therefore at least as general as the paper's.
 - **PCF.** `def:pcf` presupposes separability. In the paper,
   PC(f) = {fⁿ(D) : D ∈ Irr(branch f), n ≥ 0}, where branch(f) = f(crit f) and
-  crit(f) = ⋃ ν(D̃) over the D̃ with δ > 1. This is the set of divisors
+  crit(f) = ⋃ ν(D̃) over the D̃ with ε > 1. The paper's ε is named
+  `schemeDivisorDelta`/`weightedIndexAt` in Lean. This is the set of divisors
   ν(g^{n+1}(D̃)), which is what `IsWeightedNormalizedPCF` counts, by generic
   points. The hypothesis `hpcf` is only the finiteness clause. Separability
   comes from `HasPrimeToPMonodromy` in characteristic `p`, and is proved
@@ -139,6 +148,13 @@ and Definitions `def:prime-to-p`, `def:crit-branch`, `def:pcf`,
   `lem:allsubvar-iterate`, Theorem `thm:allsubvar-pcfawd`, the normalized
   blow-up argument, and every other result of the manuscript. Where they are
   formalized in the shared library, they are built but not compared.
+- The revised manuscript adds `ex:periodic-curve-no-divisor` and
+  `prop:covered-returns`. Neither is a selected Palomar declaration. The
+  former has no Lean counterpart; the latter has the library theorems
+  `Pcf.paperP_covered_returns_unconditional` (`p > 0`) and
+  `Pcf.paperP_covered_returns_charZero_unconditional` (`p = 0`), not selected
+  here. The explanatory `rem:sharpness` is also unselected. These must
+  not be counted as certified by the present Challenge/Solution pair.
 
 ## Verification commands and results
 

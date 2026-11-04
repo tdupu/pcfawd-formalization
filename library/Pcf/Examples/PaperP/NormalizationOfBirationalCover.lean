@@ -12,7 +12,7 @@ public import Pcf.Examples.PaperP.BirationalAffineNormalization
 /-!
 # A finite birational map from a normal integral scheme is the normalization
 
-For `paper-p.tex`, Example `ex:monodromy-loss` (l. 846–868): "Its normalization is `F`", i.e.
+For `paper-p.tex`, Example `ex:monodromy-loss`: "Its normalization is `F`", i.e.
 `ν : E ×ₖ ℙ¹ → X` is the normalization of `X`.
 
 Let `ν : N → X` be a finite dominant morphism of integral schemes with `N` normal, birational in

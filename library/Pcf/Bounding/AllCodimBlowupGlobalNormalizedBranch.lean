@@ -82,7 +82,7 @@ variable {Y : Scheme.{u}} [IsIntegral Y]
 **Divergence from Stacks 02OS:** only part (1), and only its stalkwise form at
 points over the complement of the centre, on an integral base.
 
-`paper-p.tex` correspondence: Proposition 7.9 (`prop:normalized-blowup-branch`). -/
+`paper-p.tex` correspondence: Proposition 7.6 (`prop:normalized-blowup-branch`). -/
 @[stacks 02OS "part (1), stalkwise, integral base"]
 theorem globalReesToBase_stalkMap_bijective (I : Y.IdealSheafData) (x : globalRees I)
     (hx : globalReesToBase I x ∉ I.support) :
@@ -113,7 +113,7 @@ variable (I : Y.IdealSheafData) [hI : Fact (genericPoint Y ∉ I.support)]
 /-- **The global normalized blow-up of a normal scheme is an isomorphism off
 the centre, on stalks.**
 
-`paper-p.tex` correspondence: Proposition 7.9 (`prop:normalized-blowup-branch`). -/
+`paper-p.tex` correspondence: Proposition 7.6 (`prop:normalized-blowup-branch`). -/
 theorem globalNormalizedBlowupToBase_stalkMap_bijective [IsNormalScheme Y]
     (y : globalNormalizedBlowup I) (hy : globalNormalizedBlowupToBase I y ∉ I.support) :
     Function.Bijective ((globalNormalizedBlowupToBase I).stalkMap y).hom := by
@@ -152,7 +152,7 @@ variable {X : Scheme.{u}} [IsIntegral X] (f : X ⟶ Y) [IsFinite f] [IsDominant 
 /-- `prop:normalized-blowup-branch`, monodromy clause: the global normalized
 blow-up has the generic monodromy of `f`.
 
-`paper-p.tex` correspondence: Proposition 7.9 (`prop:normalized-blowup-branch`). -/
+`paper-p.tex` correspondence: Proposition 7.6 (`prop:normalized-blowup-branch`). -/
 theorem globalNormalizedBlowupMap_primeToPMonodromy (k : Type u) [Field k]
     (s : Y ⟶ Spec (.of k)) [LocallyOfFiniteType s] (p : ℕ)
     (hmono : Pcf.IsPrimeToPMonodromyMap p f) :
@@ -190,7 +190,7 @@ formally étale, and whose image in `Y'` lies outside `β⁻¹(B)`, is a
 codimension-one non-étale point `α w` of `f`, and its image in `Y'` lies over
 `f (α w)`.
 
-`paper-p.tex` correspondence: Proposition 7.9 (`prop:normalized-blowup-branch`). -/
+`paper-p.tex` correspondence: Proposition 7.6 (`prop:normalized-blowup-branch`). -/
 theorem globalNormalizedBlowupMap_branch_offCentre
     (w : globalNormalizedBlowup (I.comap f)) (hcodim : Order.coheight w = 1)
     (hw : globalNormalizedBlowupToBase I (globalNormalizedBlowupMap f I w) ∉ I.support)

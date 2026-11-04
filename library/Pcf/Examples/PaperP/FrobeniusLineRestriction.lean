@@ -121,11 +121,11 @@ noncomputable def lineSchemeMap : Spec (.of (Polynomial k)) ⟶ Spec (.of (Polyn
 noncomputable def lineEmbedding : Spec (.of (Polynomial k)) ⟶ Spec (.of (Plane k)) :=
   Spec.map (CommRingCat.ofHom (lineEvaluation k).toRingHom)
 
-/-- `paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+/-- `paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem lineSchemeMap_finite (hp : 2 ≤ p) : IsFinite (lineSchemeMap k p) :=
   (IsFinite.SpecMap_iff _).mpr (lineCoordinateMap_finite k p hp)
 
-/-- `paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+/-- `paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem lineSchemeMap_surjective (hp : 2 ≤ p) : Surjective (lineSchemeMap k p) := by
   rw [surjective_iff]
   exact (lineCoordinateMap_finite k p hp).to_isIntegral.comap_surjective
@@ -141,7 +141,7 @@ theorem lineEmbedding_range :
 
 /-- The restriction square uses actual scheme maps and a closed affine-line embedding.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem restriction_scheme_square : lineEmbedding k ≫ schemeMap k p =
     lineSchemeMap k p ≫ lineEmbedding k := by
   unfold lineEmbedding schemeMap lineSchemeMap
@@ -188,7 +188,7 @@ private theorem ramificationIdx_eq_one_of_map_under {R S : Type*} [CommRing R] [
 
 /-- The ring ramification index along the actual invariant line is one.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem lineIdeal_ramificationIdx_eq_one (hp : 0 < p) :
     letI : Algebra (Plane k) (Plane k) := (coordinateMap k p).toRingHom.toAlgebra
     (lineIdeal k).ramificationIdx (Plane k) = 1 := by

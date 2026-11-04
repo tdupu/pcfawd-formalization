@@ -14,7 +14,7 @@ public import Mathlib.RingTheory.Finiteness.Quotient
 /-!
 # Dimension drops by one along a divisor: the affine algebra
 
-Toward `paper-p.tex`, l. 554–555 (Stacks `0A21`). Every maximal ideal of
+Toward `paper-p.tex` (Stacks `0A21`). Every maximal ideal of
 `k[x₁, …, xₙ]` has height `n`, so (by Noether normalization and the repo's
 height transfer for finite extensions of finite-type domains) every maximal
 ideal of a finite-type domain has the same height.

@@ -34,7 +34,7 @@ set_option linter.style.haveILetI false
 outside the exact manuscript exceptional set. Thus its `i = 1` branch
 predicate is contained in the divisor points of that set.
 
-`paper-p.tex` correspondence: Theorem 7.5 (`thm:bounding`). -/
+`paper-p.tex` correspondence: Theorem 7.4 (`thm:bounding`). -/
 theorem paperPBoundingCharP_branchOne_subset_Sigma
     (p : ℕ) (hp : p.Prime) (k : Type u) [Field k] [CharP k p]
     {X Y : Scheme.{u}} [IsIntegral X] [IsIntegral Y]
@@ -66,7 +66,7 @@ theorem paperPBoundingCharP_branchOne_subset_Sigma
 finite for a prime-to-`p` normal finite cover, over any characteristic-`p`
 field. The branch set itself is the exact manuscript predicate.
 
-`paper-p.tex` correspondence: Theorem 7.5 (`thm:bounding`). -/
+`paper-p.tex` correspondence: Theorem 7.4 (`thm:bounding`). -/
 theorem paperPBoundingCharP_branchOne_finite
     (p : ℕ) (hp : p.Prime) (k : Type u) [Field k] [CharP k p]
     {X Y : Scheme.{u}} [IsIntegral X] [IsIntegral Y]

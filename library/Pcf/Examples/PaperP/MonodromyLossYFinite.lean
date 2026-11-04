@@ -260,7 +260,7 @@ noncomputable def P1Cover : (Proj (grading k)).OpenCover :=
 
 /-- **`y : E → ℙ¹` is finite.**
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 instance yMap_isFinite : IsFinite (yMap k) := by
   refine IsZariskiLocalAtTarget.of_openCover (P1Cover k) fun i => ?_
   rcases i with i | i

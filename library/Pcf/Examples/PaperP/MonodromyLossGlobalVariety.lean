@@ -13,7 +13,7 @@ public import Pcf.Examples.PaperP.BasilicaProjectiveWeightedPCF
 /-!
 # The global pinched `X` of `ex:monodromy-loss` is a variety, and `ν` is finite
 
-For `paper-p.tex`, Example `ex:monodromy-loss` (l. 846–868): "the resulting nonnormal variety
+For `paper-p.tex`, Example `ex:monodromy-loss`: "the resulting nonnormal variety
 `X`".
 
 * **`nu_isFinite`**: `ν : E ×ₖ ℙ¹ ⟶ X` is finite (chartwise `Spec pr₂`, `TwoChartPinchFinite`);

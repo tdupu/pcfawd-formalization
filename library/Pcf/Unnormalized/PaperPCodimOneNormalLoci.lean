@@ -11,9 +11,9 @@ public import Pcf.Bounding.PaperPIteration
 /-!
 # Coincidence of the three loci in codimension-one normal varieties
 
-`paper-p.tex`, l. 2227–2229: if `A` and `B` are regular in codimension one,
+`paper-p.tex`: if `A` and `B` are regular in codimension one,
 then `branch(g) = branch₀(g) = branch₁(g)` (characteristic zero).
-`paper-p.tex`, l. 2375–2378: `PC(f) ⊆ PC₀(f) ⊆ PC₁(f)`, and when `X` is
+`paper-p.tex`: `PC(f) ⊆ PC₀(f) ⊆ PC₁(f)`, and when `X` is
 regular in codimension one the three notions of PCF coincide.
 
 Divisors are represented by their generic points (convention C1), so the

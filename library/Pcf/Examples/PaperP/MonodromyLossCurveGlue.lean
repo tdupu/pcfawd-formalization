@@ -102,7 +102,7 @@ noncomputable def glueData : Scheme.GlueData.{u} where
 
 /-- **The curve `E : y² = x³ - x`** as an actual scheme.
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 noncomputable def E : Scheme.{u} := (glueData k).glued
 
 /-- The finite chart `Spec k[x,y]/(y² - x³ + x) ⟶ E`. -/

@@ -34,7 +34,7 @@ set_option linter.style.haveILetI false
 actual finite map of original reduced divisor closures has a formally étale
 stalk. No source point is selected by a choice in the statement.
 
-`paper-p.tex` correspondence: Theorem 7.5 (`thm:bounding`). -/
+`paper-p.tex` correspondence: Theorem 7.4 (`thm:bounding`). -/
 theorem paperPBoundingCharP_at_formallyEtale
     (p : ℕ) (hp : p.Prime) (k : Type u) [Field k] [CharP k p]
     {X Y : Scheme.{u}} [IsIntegral X] [IsIntegral Y]
@@ -109,7 +109,7 @@ theorem paperPBoundingCharP_at_formallyEtale
 /-- The pointwise stalk result gives actual étale neighborhoods for the
 original reduced restriction. Finiteness supplies local finite presentation.
 
-`paper-p.tex` correspondence: Theorem 7.5 (`thm:bounding`). -/
+`paper-p.tex` correspondence: Theorem 7.4 (`thm:bounding`). -/
 theorem paperPBoundingCharP_at_etaleNeighborhood
     (p : ℕ) (hp : p.Prime) (k : Type u) [Field k] [CharP k p]
     {X Y : Scheme.{u}} [IsIntegral X] [IsIntegral Y]

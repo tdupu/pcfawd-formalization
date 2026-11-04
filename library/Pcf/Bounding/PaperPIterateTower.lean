@@ -10,7 +10,7 @@ public import Pcf.Bounding.PaperPIteration
 public import Pcf.Bounding.SchemePrimeToPIteration
 
 /-!
-# The tower of iterates (`paper-p.tex`, l. 1773–1780)
+# The tower of iterates (`paper-p.tex`)
 
 The iterates of a finite surjective separable `k`-morphism `f : X → X` form
 the tower with `X_n = X` and `h_n = f`. This file constructs that tower as an
@@ -85,7 +85,7 @@ private theorem isPrimeToPMonodromyMap_congr (p : ℕ) {Y Z : Scheme.{u}}
   subst h
   rfl
 
-/-- **`paper-p.tex`, l. 1773–1778.** The tower of iterates of `f` is PCF
+/-- **`paper-p.tex`.** The tower of iterates of `f` is PCF
 (normalized weighted branch divisors counted on the base) exactly when `f`
 is separable normalized PCF. -/
 theorem iterateTower_isNormalizedPCF_iff [IsLocallyNoetherian X] [NoetherianSpace X] :
@@ -118,7 +118,7 @@ theorem iterateTower_isNormalizedPCF_iff [IsLocallyNoetherian X] [NoetherianSpac
   rw [hunion]
   exact ⟨fun h => ⟨hsep, h⟩, fun h => h.2⟩
 
-/-- **`paper-p.tex`, l. 1778–1779.** The tower of iterates has monodromy not
+/-- **`paper-p.tex`.** The tower of iterates has monodromy not
 divisible by `p` when `f` has prime-to-`p` monodromy. -/
 theorem iterateTower_monodromyNotDivisibleBy (p : ℕ)
     (hmono : IsPrimeToPMonodromyMap p f) :

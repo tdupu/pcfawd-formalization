@@ -33,7 +33,7 @@ open Pcf.Examples.PaperP.FrobeniusPinchingBranchExact
 
 variable (k : Type*) [Field k] (p : ℕ) [Fact p.Prime] [CharP k p]
 
-/-- `paper-p.tex` correspondence: Example 4.5 (`ex:frobenius-pinching`). -/
+/-- `paper-p.tex` correspondence: Example 4.6 (`ex:frobenius-pinching`). -/
 theorem frobeniusPinching_source_statement (hp : 5 ≤ p) :
     (letI := (Hs_generic_isField k).toField
      letI := ((Hs k).stalkMap (genericPoint (Spec (.of (Plane k))))).hom.toAlgebra

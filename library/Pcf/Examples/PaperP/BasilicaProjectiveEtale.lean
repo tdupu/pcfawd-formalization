@@ -234,7 +234,7 @@ theorem jacobian_mem_iff (h2 : (2 : k) ≠ 0) (p : Proj (grading k)) :
 
 /-- The actual global étale locus, in characteristic different from two.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem global_etaleAt_iff (h2 : (2 : k) ≠ 0) (p : Proj (grading k)) :
     Pcf.Stacks.IsStacksEtaleAt (schemeMap k) p ↔ p ≠ zero k ∧ p ≠ infinity k := by
   unfold schemeMap
@@ -244,7 +244,7 @@ theorem global_etaleAt_iff (h2 : (2 : k) ≠ 0) (p : Proj (grading k)) :
 
 /-- The actual full non-étale stalk locus consists of the two critical scheme points.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem global_nonEtaleLocus_eq_pair (h2 : (2 : k) ≠ 0) :
     Pcf.schemeNonEtaleLocus (schemeMap k) = {zero k, infinity k} := by
   unfold schemeMap
@@ -268,7 +268,7 @@ def globalNonEtalePostorbit : Set (Proj (grading k)) :=
 
 /-- The actual non-étale postcritical point orbit is exactly the displayed three points.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem globalNonEtalePostorbit_eq_threePoints (h2 : (2 : k) ≠ 0) :
     globalNonEtalePostorbit k = threePoints k := by
   unfold globalNonEtalePostorbit

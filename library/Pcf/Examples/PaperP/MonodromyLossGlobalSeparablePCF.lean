@@ -13,7 +13,7 @@ public import Pcf.Bounding.AllSubvarietyRecursive
 /-!
 # `f` is PCF in the sense of `def:pcf` (`ex:monodromy-loss`)
 
-For `paper-p.tex`, Example `ex:monodromy-loss` (l. 846–868): "`f` is PCF". The manuscript's
+For `paper-p.tex`, Example `ex:monodromy-loss`: "`f` is PCF". The manuscript's
 `def:pcf` is encoded as `Pcf.IsSeparableNormalizedPCF k s f`: `f` is generically separable and the
 weighted (`δ`) branch dynamics of its normalization lift is post-critically finite.
 
@@ -80,7 +80,7 @@ instance normalizationLift_etale : Etale (Pcf.schemeGlobalNormalizationLift (fX 
 
 /-- **`f` is PCF in the sense of `def:pcf`** (`Pcf.IsSeparableNormalizedPCF`).
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 theorem fX_isSeparableNormalizedPCF : Pcf.IsSeparableNormalizedPCF k (sX k i hi) (fX k i hi) := by
   rw [Pcf.isSeparableNormalizedPCF_iff_downstairs, Pcf.isWeightedNormalizedPCFDownstairs_iff]
   exact ⟨fX_isGenericallySeparable k i hi, deltaDynamics_isPCF_of_etale _⟩

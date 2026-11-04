@@ -337,7 +337,7 @@ local instance dominant : IsDominant (schemeMap k p c (Fact.out : p.Prime).pos) 
 
 /-- The normalized weighted critical generic points are exactly those of `H₀` and `H₂`.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem weightedCriticalPointSet_eq :
     Pcf.weightedCriticalPointSet (schemeMap k p c (Fact.out : p.Prime).pos) =
       {H0gen k, H2gen k} := by
@@ -360,7 +360,7 @@ theorem weightedCriticalPointSet_eq :
 
 /-- The normalized weighted branch generic points are exactly those of `H₀` and `H₂`.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem weightedBranchPointSet_eq :
     Pcf.weightedBranchPointSet (schemeMap k p c (Fact.out : p.Prime).pos) =
       {H0gen k, H2gen k} := by
@@ -369,7 +369,7 @@ theorem weightedBranchPointSet_eq :
 
 /-- The normalized weighted postcritical generic points are exactly those of `H₀` and `H₂`.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem weightedPostcriticalPointSet_eq :
     Pcf.weightedPostcriticalPointSet (schemeMap k p c (Fact.out : p.Prime).pos) =
       {H0gen k, H2gen k} := by
@@ -395,7 +395,7 @@ theorem weightedPostcriticalPointSet_eq :
 
 /-- The manuscript's closed normalized weighted critical locus is `H₀ ∪ H₂`.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem weightedCriticalLocus_eq :
     Pcf.weightedCriticalLocus (schemeMap k p c (Fact.out : p.Prime).pos) = H0 k ∪ H2 k := by
   rw [Pcf.weightedCriticalLocus, weightedCriticalPointSet_eq, Set.insert_eq, closure_union,
@@ -403,7 +403,7 @@ theorem weightedCriticalLocus_eq :
 
 /-- The manuscript's closed normalized weighted branch locus is `H₀ ∪ H₂`.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem weightedBranchLocus_eq :
     Pcf.weightedBranchLocus (schemeMap k p c (Fact.out : p.Prime).pos) = H0 k ∪ H2 k := by
   rw [Pcf.weightedBranchLocus, weightedBranchPointSet_eq, Set.insert_eq, closure_union,
@@ -411,7 +411,7 @@ theorem weightedBranchLocus_eq :
 
 /-- The actual global wild-example map is generically separable.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem isGenericallySeparable :
     Pcf.IsGenericallySeparable (schemeMap k p c (Fact.out : p.Prime).pos) := by
   apply Pcf.isGenericallySeparable_of_formallyEtale_generic
@@ -458,7 +458,7 @@ theorem isWeightedNormalizedPCF :
 
 /-- The ambient separable normalized PCF predicate, the root of `def:pcfawd`.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem isSeparableNormalizedPCF :
     Pcf.IsSeparableNormalizedPCF k (structureMap k)
       (schemeMap k p c (Fact.out : p.Prime).pos) :=

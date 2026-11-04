@@ -145,7 +145,7 @@ noncomputable def affineEmbedding : Spec (.of (Polynomial k)) ⟶ Proj (grading 
 
 /-- The actual global basilica morphism restricts to the actual affine morphism.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem affineEmbedding_comp_map :
     affineEmbedding k ≫ schemeMap k = BasilicaAffine.schemeMap k ≫ affineEmbedding k := by
   unfold affineEmbedding
@@ -246,7 +246,7 @@ theorem global_etaleAt_affineEmbedding_iff (p : Spec (.of (Polynomial k))) :
 
 /-- The global morphism is étale on its affine chart exactly away from the origin.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem global_etaleAt_affine_iff_ne_zero [CharZero k] (p : Spec (.of (Polynomial k))) :
     Pcf.Stacks.IsStacksEtaleAt (schemeMap k) (affineEmbedding k p) ↔
       p ≠ BasilicaAffine.closedPoint k 0 := by

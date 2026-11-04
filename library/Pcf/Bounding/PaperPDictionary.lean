@@ -27,7 +27,7 @@ universe u
 integral effective divisor is equivalent to the existence of affine
 neighborhoods on which the finite morphism is étale.
 
-`paper-p.tex` correspondence: Remark 2.3 (`rem:why-normalized`), Lemma 2.4 (`lem:dictionary`). -/
+`paper-p.tex` correspondence: Remark 2.4 (`rem:why-normalized`), Lemma 2.4 (`lem:dictionary`). -/
 theorem paperP_divisorDelta_eq_one_iff_etaleAt
     {X Y : Scheme.{u}} (f : X ⟶ Y)
     [IsFinite f] [IsDominant f]

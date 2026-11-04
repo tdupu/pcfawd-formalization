@@ -9,7 +9,7 @@ public import Pcf.Bounding.ReducedFiberBranch
 public import Mathlib.RingTheory.Spectrum.Prime.Topology
 
 /-!
-# Scheme-level fibre decomposition over a divisor (`paper-p.tex`, l. 364–371)
+# Scheme-level fibre decomposition over a divisor (`paper-p.tex`)
 
 The source: for a finite dominant map `g̃ : Ã → B̃` of normal varieties and an
 integral divisor `Ẽ` of `B̃`, "the fibre of `g̃` over the generic point of `Ẽ` is
@@ -258,7 +258,7 @@ abbrev schemeDivisorFibreFactor (E : SchemeDivisorPoint Y) (D : SchemeDivisorPoi
     IsLocalRing.maximalIdeal (X.presheaf.stalk D.1.1) ^ schemeDivisorRamificationIdx f D.1
 
 set_option backward.isDefEq.respectTransparency false in
-/-- **`paper-p.tex` l. 364–371, on a chart.** The global sections of the
+/-- **`paper-p.tex`, on a chart.** The global sections of the
 scheme-theoretic fibre of `f` over a codimension-one point `E` are the product,
 over the codimension-one points `D` of `X` above `E`, of
 `𝒪_{X,D} / 𝔪_D^{e(D/E)}`. -/
@@ -290,7 +290,7 @@ def schemeFiberΓEquivPiOfChart (U : Y.affineOpens) (E : SchemeDivisorPoint Y)
       chartQuotientPowEquivStalk f U (fibrePrimeHeightOne p q)).trans <|
     RingEquiv.piCongrLeft (schemeDivisorFibreFactor f E) (fibrePrimeEquivDivisorsOver f U E hE)
 
-/-- **`paper-p.tex` l. 364–371 (product decomposition).** For a finite dominant
+/-- **`paper-p.tex` (product decomposition).** For a finite dominant
 morphism `f : X → Y` of normal integral schemes with `Y` locally Noetherian and a
 codimension-one point `E` of `Y`, the ring of global sections of the
 scheme-theoretic fibre `f.fiber E` is isomorphic to
@@ -306,7 +306,7 @@ def schemeFiberΓEquivPi (E : SchemeDivisorPoint Y) :
     exact ⟨⟨W, hW⟩, hEW⟩
   schemeFiberΓEquivPiOfChart f h.choose E h.choose_spec
 
-/-- **`paper-p.tex` l. 364–371 (reducedness).** The scheme-theoretic fibre over
+/-- **`paper-p.tex` (reducedness).** The scheme-theoretic fibre over
 a codimension-one point `E` is reduced exactly when every codimension-one point
 above `E` has ramification index one. -/
 theorem schemeFiber_isReduced_iff_forall_divisorsOver (E : SchemeDivisorPoint Y) :
@@ -315,7 +315,7 @@ theorem schemeFiber_isReduced_iff_forall_divisorsOver (E : SchemeDivisorPoint Y)
   rw [schemeDivisorFiber_isReduced_iff_forall_schemeDivisorRamificationIdx_eq_one f E]
   exact ⟨fun h D => h D.1 D.2, fun h D hD => h ⟨D, hD⟩⟩
 
-/-- **`paper-p.tex` l. 364–371 (reducedness of the fibre ring).** The ring
+/-- **`paper-p.tex` (reducedness of the fibre ring).** The ring
 `Γ(f.fiber E)` (the product of `paper-p` l. 364–371) is reduced exactly when
 every codimension-one point above `E` has ramification index one. -/
 theorem schemeFiberΓ_isReduced_iff_forall_divisorsOver (E : SchemeDivisorPoint Y) :

@@ -16,7 +16,7 @@ public import Mathlib.FieldTheory.IsAlgClosed.AlgebraicClosure
 /-!
 # The actual square of `lem:primary-fibres` on affine charts
 
-`paper-p.tex`, proof of Lemma `lem:primary-fibres` (live source l. 1233–1276):
+`paper-p.tex`, proof of Lemma `lem:primary-fibres`:
 
 > Put `K=k(B)` and `L=k(E)`. Choose a finite purely inseparable `K'/K` such that the reduction
 > of the generic fibre after base change is geometrically reduced. Its function field `L'=LK'`

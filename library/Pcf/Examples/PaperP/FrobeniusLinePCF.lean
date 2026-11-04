@@ -53,7 +53,7 @@ local instance pcfNormalizationIso : IsIso (Pcf.Palomar.normalizationMap
 
 /-- The entire weighted normalized postcritical generic-point set is a singleton.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem schemeMap_weightedPostcriticalPointSet :
     Pcf.weightedPostcriticalPointSet (schemeMap k p) = {linePoint k} := by
   simp only [Pcf.weightedPostcriticalPointSet, schemeMap_weightedBranchPointSet,
@@ -61,7 +61,7 @@ theorem schemeMap_weightedPostcriticalPointSet :
 
 /-- The ambient map satisfies the paper's ordinary separable normalized PCF predicate.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem schemeMap_isSeparableNormalizedPCF :
     Pcf.IsSeparableNormalizedPCF k (planeStructure k) (schemeMap k p) := by
   apply (Pcf.isSeparableNormalizedPCF_iff_downstairs k (planeStructure k) (schemeMap k p)).2

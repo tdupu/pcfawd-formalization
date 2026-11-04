@@ -54,7 +54,7 @@ local instance planeNormalizationIso : IsIso (Pcf.Palomar.normalizationMap
 
 /-- The exact integral effective divisor locus of weighted degree greater than one.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem schemeMap_divisorWeightedCritical :
     {d : Pcf.SchemeDivisorPoint (Spec (.of (Plane k))) |
       1 < Pcf.schemeDivisorDelta (schemeMap k p) d} = {lineDivisor k} := by
@@ -62,7 +62,7 @@ theorem schemeMap_divisorWeightedCritical :
 
 /-- The normalized weighted critical generic-point set is exactly the line's generic point.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem schemeMap_weightedCriticalPointSet :
     Pcf.weightedCriticalPointSet (schemeMap k p) = {linePoint k} := by
   rw [Pcf.weightedCriticalPointSet_eq_schemeDelta_of_normal,
@@ -71,7 +71,7 @@ theorem schemeMap_weightedCriticalPointSet :
 
 /-- The normalized weighted branch generic-point set is exactly the line's generic point.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem schemeMap_weightedBranchPointSet :
     Pcf.weightedBranchPointSet (schemeMap k p) = {linePoint k} := by
   rw [Pcf.weightedBranchPointSet_eq_schemeDelta_image_of_normal,
@@ -81,7 +81,7 @@ theorem schemeMap_weightedBranchPointSet :
 
 /-- The manuscript's normalized non-étale critical locus is exactly `V(v)`.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem schemeMap_weightedCriticalLocus :
     Pcf.weightedCriticalLocus (schemeMap k p) =
       PrimeSpectrum.zeroLocus (lineIdeal k : Set (Plane k)) := by
@@ -91,7 +91,7 @@ theorem schemeMap_weightedCriticalLocus :
 
 /-- The manuscript's normalized branch locus is exactly the invariant line `V(v)`.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem schemeMap_weightedBranchLocus :
     Pcf.weightedBranchLocus (schemeMap k p) =
       PrimeSpectrum.zeroLocus (lineIdeal k : Set (Plane k)) := by

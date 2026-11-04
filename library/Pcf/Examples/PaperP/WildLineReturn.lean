@@ -159,7 +159,7 @@ Divergence from Stacks: only assertion (2) is proved, for this one graded map, w
 is surjective in every degree; the assertion `U(ψ) = Y` is implicit in Mathlib's
 `Proj.map` hypothesis and the twisting-sheaf assertion (3) is not stated.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 @[stacks 01N0 "closed-immersion part, specialization to H₀"]
 theorem lineEmbedding_isClosedImmersion : IsClosedImmersion (lineEmbedding k) := by
   apply IsZariskiLocalAtTarget.of_iSup_eq_top

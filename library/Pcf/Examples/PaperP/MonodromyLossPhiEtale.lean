@@ -326,7 +326,7 @@ instance phi_locallyOfFinitePresentation : LocallyOfFinitePresentation (phi k i 
 
 /-- **`φ = 1 + ι : E ⟶ E` is étale.**
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 instance phi_etale : Etale (phi k i hi) :=
   Etale.of_formallyUnramified_of_flat _
 

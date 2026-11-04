@@ -83,7 +83,7 @@ monodromy not divisible by `p`, every `A = closure {a}` with `f(A) = B`, and eve
 `A'` of `α⁻¹(A)` dominating `A` with `f'(A') = B'`: each divisor `D` of `B` outside `Bad` over
 which `f'|_{A'}` is étale (at every divisor of `A'` over `D`) is not in `branch(g)`.
 
-`paper-p.tex` correspondence: Proposition 7.11 (`prop:bound-blowup`). -/
+`paper-p.tex` correspondence: Proposition 7.7 (`prop:bound-blowup`). -/
 theorem exists_finite_bad_for_global_blowup_component
     (p : ℕ) [Fact p.Prime] (k : Type u) [Field k] [CharP k p]
     (s : Y ⟶ Spec (.of k)) [LocallyOfFiniteType s]
@@ -172,7 +172,7 @@ omit [IsNormalScheme Y] in
 zero every finite cover has monodromy not divisible by the characteristic. Normality of `Y` is
 not needed here.
 
-`paper-p.tex` correspondence: Proposition 7.11 (`prop:bound-blowup`). -/
+`paper-p.tex` correspondence: Proposition 7.7 (`prop:bound-blowup`). -/
 theorem exists_finite_bad_for_global_blowup_component_charZero
     (k : Type u) [Field k] [CharZero k]
     (s : Y ⟶ Spec (.of k)) [LocallyOfFiniteType s]
@@ -259,7 +259,7 @@ is an irreducible component of `β⁻¹(B)` dominating `B`, and there is a finit
 `Y`, `b` and the generic point of `B'`: see `exists_finite_bad_for_global_blowup_component` for the
 uniform quantifier order.
 
-`paper-p.tex` correspondence: Proposition 7.11 (`prop:bound-blowup`). -/
+`paper-p.tex` correspondence: Proposition 7.7 (`prop:bound-blowup`). -/
 theorem BlowupRestrictionData.boundBlowup
     (p : ℕ) [Fact p.Prime] (k : Type u) [Field k] [CharP k p]
     (s : Y ⟶ Spec (.of k)) [LocallyOfFiniteType s]
@@ -290,7 +290,7 @@ theorem BlowupRestrictionData.boundBlowup
 omit [IsNormalScheme Y] in
 /-- **`prop:bound-blowup` for fixed blow-up restriction data, characteristic zero.**
 
-`paper-p.tex` correspondence: Proposition 7.11 (`prop:bound-blowup`). -/
+`paper-p.tex` correspondence: Proposition 7.7 (`prop:bound-blowup`). -/
 theorem BlowupRestrictionData.boundBlowup_charZero
     (k : Type u) [Field k] [CharZero k]
     (s : Y ⟶ Spec (.of k)) [LocallyOfFiniteType s]

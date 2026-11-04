@@ -78,7 +78,7 @@ of `Ã'` whose image `D₁ = α̃(F'')` is a divisor of `Ã`, with `F = f'(ν F'
 `F' = ν F''`, then for a uniformizer `t` of `𝒪_{B,D}` and a uniformizer `t₁` of `𝒪_{Ã,D₁}`,
 `v_F(q^* t) = v_{F''}(α̃^* g̃^* t) = e(D₁/D̃) · v_{F''}(α̃^* t₁)`.
 
-`paper-p.tex` correspondence: Proposition 7.11 (`prop:bound-blowup`). -/
+`paper-p.tex` correspondence: Proposition 7.7 (`prop:bound-blowup`). -/
 theorem boundBlowup_valuation_display (k : Type u) [Field k] (s : Y ⟶ Spec (.of k))
     [LocallyOfFiniteType s]
     (x : SchemeDivisorPoint (Palomar.normalization D.A'))

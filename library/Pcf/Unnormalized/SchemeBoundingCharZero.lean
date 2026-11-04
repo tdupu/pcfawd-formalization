@@ -106,7 +106,7 @@ theorem paperPBoundingCharZero_sigmaDivisors_finite
 /-- The actual finite map of original reduced divisors has a finite
 unnormalized étale branch locus.
 
-`paper-p.tex` correspondence: Theorem 7.5 (`thm:bounding`). -/
+`paper-p.tex` correspondence: Theorem 7.4 (`thm:bounding`). -/
 theorem paperPBoundingCharZero_branchOne_finite
     (k : Type u) [Field k] [CharZero k]
     {X Y : Scheme.{u}} [IsIntegral X] [IsIntegral Y]

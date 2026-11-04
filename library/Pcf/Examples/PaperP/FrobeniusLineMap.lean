@@ -153,11 +153,11 @@ theorem coordinateMap_injective (hp : 2 ≤ p) : Function.Injective (coordinateM
 noncomputable def schemeMap : Spec (.of (Plane k)) ⟶ Spec (.of (Plane k)) :=
   Spec.map (CommRingCat.ofHom (coordinateMap k p).toRingHom)
 
-/-- `paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+/-- `paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem schemeMap_finite (hp : 2 ≤ p) : IsFinite (schemeMap k p) :=
   (IsFinite.SpecMap_iff _).mpr (coordinateMap_finite k p hp)
 
-/-- `paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+/-- `paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem schemeMap_surjective (hp : 2 ≤ p) : Surjective (schemeMap k p) := by
   rw [surjective_iff]
   exact (coordinateMap_finite k p hp).to_isIntegral.comap_surjective

@@ -13,7 +13,7 @@ public import Mathlib.RingTheory.Ideal.GoingDown
 /-!
 # Blow-up restriction data on the global normalized blow-up
 
-`latex/paper-p.tex`, Definition `def:blowup-restriction-data`, fixes normalized blow-up data
+former `latex/paper-p.tex` Definition `def:blowup-restriction-data`, fixes normalized blow-up data
 `(f : X → Y, A, B, X', Y', α, β)`, the finite lift `f' : X' → Y'`, the restriction
 `g = f|_A : A → B`, an irreducible component `A'` of `α⁻¹(A)` dominating `A`, and the reduced
 closed image `B' = f'(A')`. The first sentence of Proposition `prop:bound-blowup` says that `B'` is
@@ -108,7 +108,7 @@ end Components
 generization of an image point lifts to a generization. This is Mathlib's affine going down for
 integral extensions of an integrally closed domain (Stacks 00H8), globalized over affine opens.
 
-`paper-p.tex` correspondence: Definition 7.10 (`def:blowup-restriction-data`). -/
+`paper-p.tex` historical locator: former Definition 7.10 (`def:blowup-restriction-data`). -/
 theorem generalizingMap_of_isFinite_of_isNormalScheme {X Y : Scheme.{u}} [IsIntegral X]
     [IsIntegral Y] [IsNormalScheme Y] (f : X ⟶ Y) [IsFinite f] [IsDominant f] :
     GeneralizingMap f := by
@@ -158,7 +158,7 @@ Divergence from Stacks: Stacks proves the blow-up in a finite-type ideal is proj
 records only the resulting properness, and assumes the base locally Noetherian so that every
 ideal of the sheaf is finitely generated.
 
-`paper-p.tex` correspondence: Definition 7.10 (`def:blowup-restriction-data`). -/
+`paper-p.tex` historical locator: former Definition 7.10 (`def:blowup-restriction-data`). -/
 @[stacks 02NS "(1), properness only"]
 theorem globalReesToBase_isProper [IsLocallyNoetherian Y] (I : Y.IdealSheafData) :
     IsProper (globalReesToBase I) := by
@@ -222,14 +222,14 @@ theorem fact_genericPoint_not_mem_pointCentre [IsIntegral X] [IsIntegral Y] (f :
 
 variable [IsIntegral X] [IsIntegral Y] (f : X ⟶ Y) [IsFinite f] [IsDominant f]
 
-/-- `latex/paper-p.tex`, Definition `def:blowup-restriction-data`, on the global normalized
+/-- former `latex/paper-p.tex` Definition `def:blowup-restriction-data`, on the global normalized
 blow-ups `X' = globalNormalizedBlowup ((pointCentre b).comap f)` and
 `Y' = globalNormalizedBlowup (pointCentre b)`. The subvariety `A ⊊ X` is the closure of `a`, with
 `B = f(A) = closure {b}`. The component `A'` of `α⁻¹(A)` is recorded by its generic point
 `point`: its closure is an irreducible component of `α⁻¹(A)` (as a subspace), and `A'` dominates
 `A`, that is `α point = a`. The restricted maps and `B' = f'(A')` are defined below.
 
-`paper-p.tex` correspondence: Definition 7.10 (`def:blowup-restriction-data`). -/
+`paper-p.tex` historical locator: former Definition 7.10 (`def:blowup-restriction-data`). -/
 structure BlowupRestrictionData (a : X) (b : Y) [Fact (genericPoint Y ∉ (pointCentre b).support)]
     where
   /-- `A ⊊ X`. -/

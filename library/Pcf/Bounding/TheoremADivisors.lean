@@ -10,15 +10,13 @@ public import Pcf.Bounding.TheoremAWeightedDownstairs
 /-!
 # PCF all the way down on divisors, in every characteristic
 
-`latex/paper-p.tex`, Definition `def:pcfawd`, is the divisorial recursion:
-`f` is PCF, and for every preperiodic integral effective divisor `A` with
-`f^{r+s}(A) = f^r(A)` the return `f^s` on `f^r(A)` is again PCF all the way
-down. `IsPCFAllDivisors` states it with the same PCF predicate, return maps and
-original reduced subvarieties as `IsPCFAllSubvarieties`, but quantifying only
+`IsPCFAllDivisors` is the divisorial consequence of the all-subvariety
+recursion in `latex/paper-p.tex`, Definition `def:pcfawd`. It uses the same PCF
+predicate, return maps, and original reduced subvarieties, but quantifies only
 over codimension-one points. Since a codimension-one point is a proper
-subvariety, the all-subvariety property implies it. This gives Corollary
-`cor:charp-pcfawd` in characteristic `p` and the divisorial form of
-`cor:pcfawd` in characteristic zero.
+subvariety, the all-subvariety property implies this divisorial property in
+both characteristics. The current paper's `cor:pcfawd` asserts the stronger
+all-subvariety property in characteristic zero.
 -/
 
 @[expose] public section
@@ -31,10 +29,11 @@ open AlgebraicGeometry CategoryTheory TopologicalSpace
 
 noncomputable section
 
-/-- `paper-p.tex`, Definition `def:pcfawd`, through `d` recursive divisor
-returns.
+/-- Divisorial consequence of `paper-p.tex`, Definition `def:pcfawd`,
+through `d` recursive divisor returns.
 
-`paper-p.tex` correspondence: Definition 3.3 (`def:pcfawd`). -/
+This is weaker than the definition's recursion over every proper integral
+closed subvariety. -/
 def IsPCFAllDivisorsAtDepth
     (k : Type u) [Field k]
     (d : ℕ) {X : Scheme.{u}}
@@ -51,10 +50,10 @@ def IsPCFAllDivisorsAtDepth
             ((pointClosureIdealSheaf (schemePointIterate f r C.1)).subschemeι ≫ s)
             (eventuallyPeriodicPointReturn f r p C.1 hperiodic)
 
-/-- **PCF all the way down** (`paper-p.tex`, Definition `def:pcfawd`), on the
-original reduced divisors, to every depth.
+/-- Divisorial PCF all the way down, on the original reduced divisors,
+to every depth.
 
-`paper-p.tex` correspondence: Definition 3.3 (`def:pcfawd`). -/
+This is a consequence of, not an exact encoding of, `def:pcfawd`. -/
 def IsPCFAllDivisors
     (k : Type u) [Field k]
     {X : Scheme.{u}} (s : X ⟶ Spec (.of k)) [LocallyOfFiniteType s]
@@ -98,11 +97,11 @@ theorem IsPCFAllSubvarieties.isPCFAllDivisors
     (h : IsPCFAllSubvarieties k s f) : IsPCFAllDivisors k s f :=
   fun d => IsPCFAllSubvarietiesAtDepth.isPCFAllDivisorsAtDepth k d s f (h d)
 
-/-- **PCF all the way down in characteristic zero** (`paper-p.tex`,
-`cor:pcfawd`), on the original reduced divisors, from the paper's PCF
-hypothesis.
+/-- Divisorial consequence in characteristic zero of the all-subvariety
+result `paper-p.tex`, `cor:pcfawd`, from the paper's PCF hypothesis.
 
-`paper-p.tex` correspondence: Conjecture 3.4 (`conj:pcfawd`), Corollary 9.6 (`cor:pcfawd`). -/
+The exact all-subvariety conclusion is proved by
+`isPCFAllSubvarieties_charZero_of_downstairsPCF`. -/
 theorem isPCFAllDivisors_charZero_of_downstairsPCF
     (k : Type u) [Field k] [CharZero k]
     {X : Scheme.{u}} [IsIntegral X] [IsLocallyNoetherian X] [NoetherianSpace X]
@@ -113,11 +112,11 @@ theorem isPCFAllDivisors_charZero_of_downstairsPCF
   IsPCFAllSubvarieties.isPCFAllDivisors k s f
     (isPCFAllSubvarieties_charZero_of_downstairsPCF k s f hpcf)
 
-/-- **PCF all the way down in characteristic `p`** (`paper-p.tex`,
-`cor:charp-pcfawd`), on the original reduced divisors, from the paper's PCF
-hypothesis and prime-to-`p` monodromy.
+/-- Divisorial consequence in characteristic `p` of the all-subvariety
+Theorem A, from the paper's PCF hypothesis and prime-to-`p` monodromy.
 
-`paper-p.tex` correspondence: Corollary 9.6 (`cor:pcfawd`). -/
+The exact all-subvariety conclusion is proved by
+`isPCFAllSubvarieties_charP_of_downstairsPCF`. -/
 theorem isPCFAllDivisors_charP_of_downstairsPCF
     (p : ℕ) (hp : p.Prime) (k : Type u) [Field k] [CharP k p]
     {X : Scheme.{u}} [IsIntegral X] [IsLocallyNoetherian X] [NoetherianSpace X]

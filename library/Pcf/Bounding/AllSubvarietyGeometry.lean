@@ -14,7 +14,7 @@ An integral closed subvariety of an integral scheme is the reduced closure of
 its generic point.  These constructions use an arbitrary point of the original
 scheme, rather than a codimension-one point or a normalization.  They supply
 the geometric objects occurring in `paper-p.tex`, Definition
-`def:pcfawd-allsubvar`.  No PCF conclusion is asserted here.
+`def:pcfawd`.  No PCF conclusion is asserted here.
 -/
 
 @[expose] public section

@@ -10,7 +10,7 @@ public import Pcf.Examples.PaperP.TwoChartPinchPushout
 /-!
 # The pinching map `ν` is finite
 
-For `paper-p.tex`, Example `ex:monodromy-loss` (l. 846–868): the pinching map `ν` of the finite
+For `paper-p.tex`, Example `ex:monodromy-loss`: the pinching map `ν` of the finite
 pushout construction [Fer03, §5.4] is finite.
 
 * `FerrandPushout.pr₂_finite`: for `π : A' → A` surjective and `β : B → A` finite, the second

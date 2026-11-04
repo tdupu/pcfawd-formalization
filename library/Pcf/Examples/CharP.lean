@@ -148,7 +148,7 @@ theorem orbit_infinite (hd : 1 ≤ d) : (Set.range (orbit K d)).Infinite :=
 `u = X 0` and `v = X 1` in `MvPolynomial (Fin 2) K`, and the specialization is the
 algebra map sending `u ↦ u`, `v ↦ 0`.
 
-`paper-p.tex` correspondence: Example 4.3 (`ex:frobenius-line`). -/
+`paper-p.tex` correspondence: Example 4.4 (`ex:frobenius-line`). -/
 theorem restriction_eq_frobenius (K : Type*) [CommRing K] (p : ℕ) :
     MvPolynomial.aeval (![MvPolynomial.X 0, 0] : Fin 2 → MvPolynomial (Fin 2) K)
         ((MvPolynomial.X 0 ^ p + MvPolynomial.X 0 * MvPolynomial.X 1 :

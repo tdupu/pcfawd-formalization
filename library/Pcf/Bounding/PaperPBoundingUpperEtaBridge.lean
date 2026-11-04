@@ -30,7 +30,7 @@ set_option linter.style.haveILetI false
 /-- The positive-characteristic bounding theorem supplies upper étaleness
 at every source divisor lying above a target divisor outside `Σ`.
 
-`paper-p.tex` correspondence: Theorem 7.5 (`thm:bounding`). -/
+`paper-p.tex` correspondence: Theorem 7.4 (`thm:bounding`). -/
 theorem paperPBoundingCharP_upperEtale_of_notSigma
     (p : ℕ) (hp : p.Prime) (k : Type u) [Field k] [CharP k p]
     {X Y : Scheme.{u}} [IsIntegral X] [IsIntegral Y]
@@ -60,7 +60,7 @@ theorem paperPBoundingCharP_upperEtale_of_notSigma
 
 /-- Characteristic-zero form of the universal upper étaleness premise.
 
-`paper-p.tex` correspondence: Theorem 7.5 (`thm:bounding`). -/
+`paper-p.tex` correspondence: Theorem 7.4 (`thm:bounding`). -/
 theorem paperPBoundingCharZero_upperEtale_of_notSigma
     (k : Type u) [Field k] [CharZero k]
     {X Y : Scheme.{u}} [IsIntegral X] [IsIntegral Y]

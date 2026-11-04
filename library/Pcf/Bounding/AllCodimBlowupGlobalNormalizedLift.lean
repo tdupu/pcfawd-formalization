@@ -41,7 +41,7 @@ variable {X Y : Scheme.{u}} (f : X ⟶ Y) [IsAffineHom f] (I : Y.IdealSheafData)
 
 /-- The global map of Rees blow-ups `Bl_{f⁻¹I}(X) ⟶ Bl_I(Y)`.
 
-`paper-p.tex` correspondence: Proposition 7.7 (`prop:normalized-blowup-construction`). -/
+`paper-p.tex` correspondence: Proposition 7.5 (`prop:normalized-blowup-construction`). -/
 def globalReesMap : globalRees (I.comap f) ⟶ globalRees I :=
   inv (liftReesComparison f I) ≫ liftReesMap f I
 
@@ -205,12 +205,12 @@ instance globalReesMap_isDominant_of_fact : IsDominant (globalReesMap f I) :=
   globalReesMap_isDominant f I hI.out
 
 /-- The normalized blow-up `f' : X' ⟶ Y'` of `f` along the centre `I`, as in
-`latex/paper-p.tex`, Definition `defn:normalized-blow-up`: the lift of the
+former `latex/paper-p.tex` Definition `defn:normalized-blow-up`: the lift of the
 global map of Rees blow-ups to the absolute normalizations. Here
 `X' = globalNormalizedBlowup (I.comap f)` is the normalization of the blow-up
 of `X` along the scheme-theoretic inverse image of the centre.
 
-`paper-p.tex` correspondence: Proposition 7.7 (`prop:normalized-blowup-construction`), Definition
+`paper-p.tex` correspondence: Proposition 7.5 (`prop:normalized-blowup-construction`), Definition
 7.8 (`defn:normalized-blow-up`). -/
 def globalNormalizedBlowupMap :
     globalNormalizedBlowup (I.comap f) ⟶ globalNormalizedBlowup I :=
@@ -272,7 +272,7 @@ theorem globalNormalizedBlowupMap_unique (k : Type u) [Field k] (s : Y ⟶ Spec 
 the global normalized blow-ups: there is a unique finite surjective morphism
 `f' : X' ⟶ Y'` with `β ∘ f' = f ∘ α`.
 
-`paper-p.tex` correspondence: Proposition 7.7 (`prop:normalized-blowup-construction`). -/
+`paper-p.tex` correspondence: Proposition 7.5 (`prop:normalized-blowup-construction`). -/
 theorem globalNormalizedBlowupMap_existsUnique_finiteSurjective (k : Type u) [Field k]
     (s : Y ⟶ Spec (.of k)) [LocallyOfFiniteType s] :
     ∃! F : globalNormalizedBlowup (I.comap f) ⟶ globalNormalizedBlowup I,

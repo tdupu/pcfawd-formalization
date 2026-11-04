@@ -123,7 +123,7 @@ theorem weightedPostcriticalPointSet_subset_globalNonEtalePostorbit :
 
 /-- The actual projective basilica map satisfies the manuscript's normalized PCF predicate.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem isWeightedNormalizedPCF (h2 : (2 : k) ≠ 0) :
     Pcf.IsWeightedNormalizedPCFDownstairs k (structureMap k) (schemeMap k) := by
   apply (Pcf.isWeightedNormalizedPCFDownstairs_iff_postcriticalPointSet_finite
@@ -215,7 +215,7 @@ theorem weightedBranchPointSet_eq_pair (h2 : (2 : k) ≠ 0) :
 
 /-- The normalized weighted postcritical generic-point set is exactly `{0, -1, ∞}`.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem weightedPostcriticalPointSet_eq_threePoints (h2 : (2 : k) ≠ 0) :
     Pcf.weightedPostcriticalPointSet (schemeMap k) = threePoints k := by
   apply Set.Subset.antisymm
@@ -261,7 +261,7 @@ theorem minusOne_isClosed : IsClosed ({minusOne k} : Set (Proj (grading k))) := 
 
 /-- The manuscript's closed normalized weighted critical locus is exactly `{0, ∞}`.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem weightedCriticalLocus_eq_pair (h2 : (2 : k) ≠ 0) :
     Pcf.weightedCriticalLocus (schemeMap k) = {zero k, infinity k} := by
   have hc : IsClosed ({zero k, infinity k} : Set (Proj (grading k))) :=
@@ -270,7 +270,7 @@ theorem weightedCriticalLocus_eq_pair (h2 : (2 : k) ≠ 0) :
 
 /-- The manuscript's closed normalized weighted branch locus is exactly `{-1, ∞}`.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem weightedBranchLocus_eq_pair (h2 : (2 : k) ≠ 0) :
     Pcf.weightedBranchLocus (schemeMap k) = {minusOne k, infinity k} := by
   have hc : IsClosed ({minusOne k, infinity k} : Set (Proj (grading k))) :=
@@ -336,7 +336,7 @@ theorem schemeMap_comp_structureMap : schemeMap k ≫ structureMap k = structure
 
 /-- In the source example's characteristic-zero scope, basilica is PCF all the way down.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem isPCFAllSubvarieties [CharZero k] :
     Pcf.IsPCFAllSubvarieties k (structureMap k) (schemeMap k) :=
   Pcf.isPCFAllSubvarieties_charZero_of_downstairsPCF k (structureMap k) (schemeMap k)

@@ -286,7 +286,7 @@ theorem two_ne_zero_of_charP [CharP k p] (hp : 3 ≤ p) : (2 : k) ≠ 0 := by
 
 /-- The manuscript's hypotheses: `char k = p ≥ 5`.
 
-`paper-p.tex` correspondence: Example 4.5 (`ex:frobenius-pinching`). -/
+`paper-p.tex` correspondence: Example 4.6 (`ex:frobenius-pinching`). -/
 theorem f_isSeparableNormalizedPCF_of_charP [CharP k p] (hp : 5 ≤ p) :
     Pcf.IsSeparableNormalizedPCF k (structureMap k p) (descendedSchemeMap k p) :=
   f_isSeparableNormalizedPCF k p (two_ne_zero_of_charP k p (by omega))

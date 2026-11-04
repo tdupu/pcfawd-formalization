@@ -595,7 +595,7 @@ theorem existsUnique_desc
 
 /-- **`Spec(B ×_A A')` is the pushout of `Spec B ← Spec A → Spec A'` in `Scheme`.**
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 @[stacks 0ET0 "with `B → A` integral"]
 theorem isPushout :
     IsPushout (Spec.map (CommRingCat.ofHom π)) (Spec.map (CommRingCat.ofHom β))

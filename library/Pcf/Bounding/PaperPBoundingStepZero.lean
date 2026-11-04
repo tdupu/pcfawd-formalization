@@ -71,7 +71,7 @@ theorem schemeDivisorPoint_notMem_closure_other_finite_divisors
 literally the union of the manuscript's other irreducible branch
 components.
 
-`paper-p.tex` correspondence: Definition 7.4 (`def:bounding-data`). -/
+`paper-p.tex` historical locator: former Definition 7.4 (`def:bounding-data`). -/
 theorem paperPBoundingOtherBranch_eq_other_components
     (k : Type u) [Field k]
     {X Y : Scheme.{u}} [IsIntegral X] [IsIntegral Y]
@@ -329,7 +329,7 @@ theorem paperPBoundingStepZero_badDivisors_finite_charZero
 `(B ∩ Z) ∪ (B ∩ Sing Y) ∪ Sing B`. The singular loci are defined by the
 regularity of the actual scheme stalks.
 
-`paper-p.tex` correspondence: Theorem 7.5 (`thm:bounding`). -/
+`paper-p.tex` correspondence: Theorem 7.4 (`thm:bounding`). -/
 def paperPBoundingSigma
     {X Y : Scheme.{u}} (f : X ⟶ Y)
     [IsFinite f] [IsDominant f]

@@ -10,7 +10,7 @@ public import Pcf.Examples.PaperP.MonodromyLossGlobalNormalization
 /-!
 # The pinched `X` of `ex:monodromy-loss` is not normal
 
-For `paper-p.tex`, Example `ex:monodromy-loss` (l. 846–868): "the resulting nonnormal variety `X`".
+For `paper-p.tex`, Example `ex:monodromy-loss`: "the resulting nonnormal variety `X`".
 
 The points `P₀ = (0, 0)` and `P₁ = (1, 0)` of `E : y² = x³ - x` are distinct with `y(P₀) = y(P₁)`,
 so `(P₀, 0) ≠ (P₁, 0)` in `E ×ₖ ℙ¹` have the same image under `ν` (`E × {0}` is pinched along
@@ -117,7 +117,7 @@ theorem nu_not_injective : ¬ Function.Injective (nu k i hi) := by
 
 /-- **`X` is not normal** (`ex:monodromy-loss`: "the resulting nonnormal variety `X`").
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 theorem X_not_isNormalScheme : ¬ Pcf.IsNormalScheme (X k i hi) := by
   intro hX
   haveI := Pcf.normalScheme_normalizationMap_isIso (X k i hi)

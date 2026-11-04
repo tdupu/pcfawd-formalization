@@ -413,7 +413,7 @@ index of the global projective morphism at the generic point of `H₀ = V(x)`
 is `p`. This is the manuscript's "the local parameter `x/z` of the target
 pulls back to `x^p(x+y)/z^(p+1)`, of valuation `p`".
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem ramificationIndexAt_H0gen :
     Pcf.Palomar.ramificationIndexAt (schemeMap k p c (Fact.out : p.Prime).pos) (H0gen k) =
       p := by
@@ -438,7 +438,7 @@ theorem schemeDivisorRamificationIdx_H0divisor :
 /-- **Wildness along `H₀`.** The index along `H₀` is ramified (`> 1`) and
 divisible by the characteristic `p`, hence zero in `k`.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem wildlyRamified_H0 [CharP k p] :
     1 < Pcf.Palomar.ramificationIndexAt (schemeMap k p c (Fact.out : p.Prime).pos) (H0gen k) ∧
       p ∣ Pcf.Palomar.ramificationIndexAt (schemeMap k p c (Fact.out : p.Prime).pos)
@@ -453,7 +453,7 @@ Theorem `thm:A`."** The actual generic function-field extension of the wild
 map does not have prime-to-`p` monodromy: prime-to-`p` monodromy would make
 every divisorial index prime to `p` (`Pcf.schemeDivisor_tame_of_primeToP`).
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem schemeMap_not_isPrimeToPMonodromyMap [CharP k p] :
     ¬ Pcf.IsPrimeToPMonodromyMap p (schemeMap k p c (Fact.out : p.Prime).pos) := by
   intro hmono
@@ -560,7 +560,7 @@ lies on `H₀` and on no other normalized weighted postcritical component of `F`
 (the only other one is `H₂`). Hence the branch locus of `F|_{H₀}` is not
 contained in `H₀ ∩ H₂ = {[0:1:0]}`.
 
-`paper-p.tex` correspondence: Example 4.4 (`ex:wild`). -/
+`paper-p.tex` correspondence: Example 4.5 (`ex:wild`). -/
 theorem branch_restriction_not_subset_H0_inter_H2 :
     linePoint k c ∈ lineEmbedding k '' Pcf.weightedBranchPointSet (lineReturnMap k p c) ∧
       linePoint k c = schemeMap k p c (Fact.out : p.Prime).pos (linePoint k 0) ∧

@@ -15,7 +15,7 @@ public import Pcf.Bounding.TheoremACharPWeighted
 
 `latex/paper-p.tex`, Theorem `thm:A`, for `p = 0`: a finite surjective PCF
 self-map of an integral variety over a field of characteristic zero is PCF
-along all subvariety chains (Definition `def:pcfawd-allsubvar`). No monodromy
+along all subvariety chains (Definition `def:pcfawd`). No monodromy
 hypothesis is needed: separability and tameness are automatic.
 
 The proof is the characteristic-`p` one: the finite-cover induction on the
@@ -51,7 +51,7 @@ space), and `f : X ⟶ X` finite and surjective (dominant) and PCF in the
 normalized sense. Then `f` is PCF along all subvariety chains: for every
 proper integral closed subvariety and all preperiods and periods, the return
 on the original reduced image is separable and PCF, recursively at every
-depth (Definition `def:pcfawd-allsubvar`). -/
+depth (Definition `def:pcfawd`). -/
 theorem isPCFAllSubvarieties_charZero (k : Type u) [Field k] [CharZero k]
     {X : Scheme.{u}} [IsIntegral X] [IsLocallyNoetherian X] [NoetherianSpace X]
     (s : X ⟶ Spec (.of k)) [LocallyOfFiniteType s]

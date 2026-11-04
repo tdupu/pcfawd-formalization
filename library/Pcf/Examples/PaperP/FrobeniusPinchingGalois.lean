@@ -215,7 +215,7 @@ variable {i j}
 
 /-- **The extension is Galois of degree `4`, with group `(ℤˣ)²` acting by sign changes.**
 
-`paper-p.tex` correspondence: Example 4.5 (`ex:frobenius-pinching`). -/
+`paper-p.tex` correspondence: Example 4.6 (`ex:frobenius-pinching`). -/
 theorem galois_of_squareFractionData (h2 : (2 : k) ≠ 0) (hd : SquareFractionData i j) :
     IsGalois F E ∧ Module.finrank F E = 4 ∧ Nonempty ((E ≃ₐ[F] E) ≃* SignGroup) := by
   classical

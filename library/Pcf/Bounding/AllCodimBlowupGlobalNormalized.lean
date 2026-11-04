@@ -21,7 +21,7 @@ and its Cartesian affine charts. For an integral base and an ideal sheaf whose
 support misses the generic point, the global Rees blow-up is integral; over a
 locally Noetherian base it is locally of finite type, hence locally of finite
 type over a field when the base is. The global normalized blow-up of
-`latex/paper-p.tex`, Definition `def:normalized-blowup-data`, is then the
+former `latex/paper-p.tex` Definition `def:normalized-blowup-data`, is then the
 absolute normalization `Palomar.normalization (globalRees I)`, which is finite
 over the global Rees blow-up in the finite-type case.
 -/
@@ -40,7 +40,7 @@ variable {Y : Scheme.{u}}
 /-- The canonical global Rees blow-up of an ideal sheaf: the relative gluing
 of the actual affine Rees `Proj`s over all affine opens.
 
-`paper-p.tex` correspondence: Definition 7.6 (`def:normalized-blowup-data`). -/
+`paper-p.tex` historical locator: former Definition 7.6 (`def:normalized-blowup-data`). -/
 abbrev globalRees (I : Y.IdealSheafData) : Scheme.{u} :=
   (canonicalReesRelativeGluingData I).glued
 
@@ -55,7 +55,7 @@ def globalReesChart (I : Y.IdealSheafData) (U : Y.affineOpens) :
 
 /-- Every affine Rees chart is the base change of its affine open.
 
-`paper-p.tex` correspondence: Definition 7.6 (`def:normalized-blowup-data`). -/
+`paper-p.tex` historical locator: former Definition 7.6 (`def:normalized-blowup-data`). -/
 theorem globalReesChart_isPullback (I : Y.IdealSheafData) (U : Y.affineOpens) :
     IsPullback (affineReesToOpen I U) (globalReesChart I U) U.1.ι (globalReesToBase I) :=
   (canonicalReesRelativeGluingData I).isPullback_natTrans_ι_toBase U
@@ -247,7 +247,7 @@ theorem globalRees_isReduced (I : Y.IdealSheafData) (hI : genericPoint Y ∉ I.s
 missing the generic point, which on an integral scheme is the nonzero
 condition; only integrality of the canonical glued Rees scheme is asserted.
 
-`paper-p.tex` correspondence: Definition 7.6 (`def:normalized-blowup-data`). -/
+`paper-p.tex` historical locator: former Definition 7.6 (`def:normalized-blowup-data`). -/
 @[stacks 02ND "support of the ideal sheaf misses the generic point"]
 theorem globalRees_isIntegral (I : Y.IdealSheafData) (hI : genericPoint Y ∉ I.support) :
     IsIntegral (globalRees I) := by
@@ -284,16 +284,16 @@ section Normalized
 variable [IsIntegral Y] (I : Y.IdealSheafData) [Fact (genericPoint Y ∉ I.support)]
 
 /-- The normalized blow-up `Y'` of `Y` along the centre `I`, as in
-`latex/paper-p.tex`, Definition `def:normalized-blowup-data`: the absolute
+former `latex/paper-p.tex` Definition `def:normalized-blowup-data`: the absolute
 normalization of the global Rees blow-up `Bl_I(Y)`.
 
-`paper-p.tex` correspondence: Definition 7.6 (`def:normalized-blowup-data`). -/
+`paper-p.tex` historical locator: former Definition 7.6 (`def:normalized-blowup-data`). -/
 abbrev globalNormalizedBlowup : Scheme.{u} :=
   Palomar.normalization (globalRees I)
 
 /-- The natural map `β : Y' ⟶ Y`.
 
-`paper-p.tex` correspondence: Definition 7.6 (`def:normalized-blowup-data`). -/
+`paper-p.tex` historical locator: former Definition 7.6 (`def:normalized-blowup-data`). -/
 def globalNormalizedBlowupToBase : globalNormalizedBlowup I ⟶ Y :=
   Palomar.normalizationMap (globalRees I) ≫ globalReesToBase I
 

@@ -56,7 +56,7 @@ local instance normalizationIso' :
 
 /-- **`ex:monodromy-loss`, the return claims.**
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 theorem return_statement :
     IsFinite (schemeMap k i hi) ∧ Surjective (schemeMap k i hi) ∧
       Pcf.IsGenericallySeparable (schemeMap k i hi) ∧

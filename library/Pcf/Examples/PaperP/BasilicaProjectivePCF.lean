@@ -66,7 +66,7 @@ theorem postcriticalSet_subset_globalNonEtalePostorbit (h2 : (2 : k) ≠ 0) :
 
 /-- The actual projective basilica scheme map is ramification-based PCF.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem isPCF (h2 : (2 : k) ≠ 0) : Pcf.Palomar.IsPCF (schemeMap k) :=
   (globalNonEtalePostorbit_finite k h2).subset
     (postcriticalSet_subset_globalNonEtalePostorbit k h2)

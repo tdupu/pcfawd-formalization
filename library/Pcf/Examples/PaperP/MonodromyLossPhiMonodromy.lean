@@ -246,7 +246,7 @@ theorem square_phi : SpecPhi1 k i hi ≫ ιA k = chartDx k ≫ phi k i hi := by
 
 /-- **Degree 2.** The actual generic stalk extension of `φ` has degree `2`.
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 theorem phi_genericDegree :
     letI := ((phi k i hi).stalkMap (genericPoint (E k))).hom.toAlgebra
     Module.finrank ((E k).presheaf.stalk (phi k i hi (genericPoint (E k))))

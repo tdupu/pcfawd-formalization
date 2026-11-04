@@ -14,7 +14,7 @@ public import Mathlib.RingTheory.Adjoin.Tower
 /-!
 # Descending "finite type" and "separated" along a finite cover
 
-For `paper-p.tex`, Example `ex:monodromy-loss` (l. 846–868): the pinched `X` is a variety. Both
+For `paper-p.tex`, Example `ex:monodromy-loss`: the pinched `X` is a variety. Both
 properties are descended from `E ×ₖ ℙ¹` along the finite surjective `ν : E ×ₖ ℙ¹ → X`.
 
 * `locallyOfFiniteType_of_finite_cover` (Artin–Tate, Stacks `00IS`): if `ν : Y → X` is finite and

@@ -11,7 +11,7 @@ public import Pcf.Examples.PaperP.TwoPieceGlue
 /-!
 # The global pinched variety `X` of `ex:monodromy-loss`
 
-For `paper-p.tex`, Example `ex:monodromy-loss` (l. 846–868): "Pinch `E × {0}` along `y : E → ℙ¹`
+For `paper-p.tex`, Example `ex:monodromy-loss`: "Pinch `E × {0}` along `y : E → ℙ¹`
 and `E × {∞}` along `y ∘ φ : E → ℙ¹`, using the finite pushout construction of [Fer03, §5.4]."
 
 * `X`: the halves `X₀ = D0.Xp` and `X∞ = Dinf.Xp` glued along `E × 𝔾ₘ` (`TwoPieceGlue`);
@@ -324,7 +324,7 @@ theorem w : iZ k ≫ nu k i hi = jZ k i hi ≫ oX k i hi := by
 `E ×ₖ ℙ¹ ←[slice0, sliceInf]− E ⨿ E −y ⨿ (y∘φ)→ ℙ¹ ⨿ ℙ¹` in `Scheme`: `X` pinches `E × {0}` along
 `y` and `E × {∞}` along `y ∘ φ`.
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 theorem isPushoutX : IsPushout (iZ k) (jZ k i hi) (nu k i hi) (oX k i hi) :=
   isPushout_of_cover (w k i hi) (TwoPieceGlue.openCover _ _) fun j => by
     rcases j with ⟨_ | _⟩

@@ -430,7 +430,7 @@ def globalReesPreimageCover : (globalRees (I.comap f)).OpenCover :=
 /-- The glued source Rees blow-up is the global Rees blow-up of the
 scheme-theoretic inverse image of the centre.
 
-`paper-p.tex` correspondence: Proposition 7.7 (`prop:normalized-blowup-construction`). -/
+`paper-p.tex` correspondence: Proposition 7.5 (`prop:normalized-blowup-construction`). -/
 instance liftReesComparison_isIso : IsIso (liftReesComparison f I) := by
   have : MorphismProperty.isomorphisms Scheme (liftReesComparison f I) := by
     rw [IsZariskiLocalAtTarget.iff_of_openCover (P := MorphismProperty.isomorphisms Scheme)

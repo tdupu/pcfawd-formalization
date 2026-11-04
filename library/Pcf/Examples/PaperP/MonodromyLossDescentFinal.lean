@@ -59,21 +59,21 @@ theorem fX_unique (f' : X k i hi ⟶ X k i hi) (h : nu k i hi ≫ f' = bigF k i 
 
 /-- **The first pinched divisor goes to the second, by `g`.**
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 @[reassoc] theorem o0_fX : (D0 k).o ≫ j0 k i hi ≫ fX k i hi =
     gMap k i hi ≫ (infData k i hi).o ≫ jInf k i hi :=
   o0_f (hg_true k i hi)
 
 /-- **The second pinched divisor goes back to the first, by the identity of `ℙ¹`.**
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 @[reassoc] theorem oInf_fX : (infData k i hi).o ≫ jInf k i hi ≫ fX k i hi =
     (D0 k).o ≫ j0 k i hi :=
   oInf_f (hg_true k i hi)
 
 /-- **The return on the first pinched divisor is `g(y) = -i (y⁴ + 1)/y³`.**
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 theorem o0_fX_fX : (D0 k).o ≫ j0 k i hi ≫ fX k i hi ≫ fX k i hi =
     gMap k i hi ≫ (D0 k).o ≫ j0 k i hi :=
   o0_f_f (hg_true k i hi)

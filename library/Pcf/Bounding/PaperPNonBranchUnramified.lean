@@ -9,7 +9,7 @@ public import Pcf.Bounding.PaperPDictionary
 public import Pcf.Bounding.TheoremAWeightedDownstairs
 
 /-!
-# A divisor that is not a branch component (`paper-p.tex`, l. 1678–1681)
+# A divisor that is not a branch component (`paper-p.tex`)
 
 The source remarks that if `B` is not a branch component, then in the proof
 of `thm:bounding` every ramification index `eᵢ` equals one and the cover is
@@ -36,7 +36,7 @@ noncomputable section
 index one at every source divisor, and is étale on an affine neighbourhood
 of each such divisor.
 
-`paper-p.tex` correspondence: Theorem 7.5 (`thm:bounding`). -/
+`paper-p.tex` correspondence: Theorem 7.4 (`thm:bounding`). -/
 theorem delta_eq_one_of_not_mem_weightedBranchPointSet
     {X Y : Scheme.{u}} (f : X ⟶ Y) [IsFinite f] [IsDominant f]
     [IsIntegral X] [IsIntegral Y] [IsLocallyNoetherian X] [IsLocallyNoetherian Y]

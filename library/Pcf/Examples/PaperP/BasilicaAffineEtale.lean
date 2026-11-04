@@ -110,7 +110,7 @@ theorem etaleAt_iff_ne_zero (p : Spec (.of k[X])) :
 
 /-- The full pointwise non-étale locus is the singleton origin.
 
-`paper-p.tex` correspondence: Example 4.2 (`ex:basilica`). -/
+`paper-p.tex` correspondence: Example 4.3 (`ex:basilica`). -/
 theorem nonEtaleLocus_eq_zero :
     {p : Spec (.of k[X]) | ¬ Pcf.Stacks.IsStacksEtaleAt (schemeMap k) p} =
       {closedPoint k 0} := by

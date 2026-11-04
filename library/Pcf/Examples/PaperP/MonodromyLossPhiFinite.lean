@@ -139,7 +139,7 @@ instance phi_locallyQuasiFinite : LocallyQuasiFinite (phi k i hi) := by
 
 /-- **`φ : E ⟶ E` is finite.**
 
-`paper-p.tex` correspondence: Example 4.6 (`ex:monodromy-loss`). -/
+`paper-p.tex` correspondence: Example 4.7 (`ex:monodromy-loss`). -/
 instance phi_isFinite : IsFinite (phi k i hi) :=
   IsFinite.of_isProper_of_locallyQuasiFinite _
 

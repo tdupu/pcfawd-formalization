@@ -15,7 +15,7 @@ public import Pcf.Bounding.AllCodimBadFinite
 `latex/paper-p.tex`, Theorem `thm:A`, for `p > 0`: a finite surjective
 separable PCF self-map with prime-to-`p` monodromy of an integral variety
 over a field of characteristic `p` is PCF along all subvariety chains
-(Definition `def:pcfawd-allsubvar`). The returns on every proper integral
+(Definition `def:pcfawd`). The returns on every proper integral
 closed subvariety, at every preperiod and period, are separable and PCF,
 recursively, on the original reduced subvarieties.
 
@@ -76,7 +76,7 @@ space), and `f : X ⟶ X` finite and surjective (dominant), separable and PCF
 in the normalized sense, with prime-to-`p` monodromy. Then `f` is PCF along
 all subvariety chains: for every proper integral closed subvariety and all
 preperiods and periods, the return on the original reduced image is separable
-and PCF, recursively at every depth (Definition `def:pcfawd-allsubvar`). -/
+and PCF, recursively at every depth (Definition `def:pcfawd`). -/
 theorem isPCFAllSubvarieties_charP
     (p : ℕ) (hp : p.Prime) (k : Type u) [Field k] [CharP k p]
     {X : Scheme.{u}} [IsIntegral X] [IsLocallyNoetherian X] [NoetherianSpace X]

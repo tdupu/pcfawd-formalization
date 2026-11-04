@@ -8,13 +8,12 @@ module
 public import Pcf.Bounding.PaperPDimensionZero
 
 /-!
-# The unconditional dimension-zero clause for `k`-morphisms
+# Automatic separability in dimension zero for `k`-morphisms
 
-`paper-p.tex`, Definition `def:pcfawd`, declares every finite surjective
-self-map of a zero-dimensional variety PCF all the way down, with no
-separate separability hypothesis. The Lean predicate `IsPCFAllDivisors`
-contains generic separability (convention C5 of the fidelity review), so the
-source clause holds in Lean once that separability is automatic.
+`paper-p.tex`, Definition `def:pcfawd`, explicitly requires separability
+in dimension zero. This file shows that the requirement is automatic for a
+finite dominant `k`-morphism of a zero-dimensional integral variety. It also
+develops the weaker divisor-only recursion `IsPCFAllDivisors`.
 
 For a `k`-morphism (`f ≫ s = s`) of a zero-dimensional integral scheme
 locally of finite type over `k` it is automatic: the function field is
@@ -23,9 +22,9 @@ hence bijective, hence separable. Without `f ≫ s = s` it fails: Frobenius of
 `Spec 𝔽_p(t)` is a finite surjective inseparable self-map of a
 zero-dimensional variety over `k = 𝔽_p(t)` that is not a `k`-morphism.
 
-Using this, l. 571 ("In dimension one, PCF all the way down is the same as
-PCF") holds for `k`-morphisms of integral schemes of dimension at most one.
-The file also proves the dimension inequality behind l. 554–555: the reduced
+Using this, the divisor-only recursion in dimension at most one is equivalent
+to PCF for finite dominant `k`-morphisms of integral schemes.
+The file also proves a dimension inequality: the reduced
 closure of a non-generic point has dimension at most one less than the
 ambient scheme.
 -/
@@ -67,7 +66,7 @@ theorem spec_field_point_eq (k : Type u) [Field k] (x y : Spec (.of k)) : x = y 
   have hy : y.asIdeal = ⊥ := Ideal.eq_bot_of_prime y.asIdeal
   exact PrimeSpectrum.ext (hx.trans hy.symm)
 
-/-- **`def:pcfawd`, dimension-zero clause, separability.** A finite dominant
+/-- **`def:pcfawd`, dimension-zero separability.** A finite dominant
 `k`-morphism of an integral scheme of dimension at most zero, locally of
 finite type over `k`, is generically separable: its generic stalk map is a
 `k`-algebra endomorphism of a finite extension of `k`, hence bijective.
@@ -145,10 +144,10 @@ theorem isGenericallySeparable_of_topologicalKrullDim_zero_of_comp_eq
   rw [hφ]
   exact hσbij.comp eX.bijective
 
-/-- **`def:pcfawd`, dimension-zero clause.** For a finite dominant
+/-- **Divisorial dimension-zero consequence of `def:pcfawd`.** For a finite dominant
 `k`-morphism of an integral scheme of dimension at most zero, locally of
-finite type over `k`, PCF all the way down holds with no separability
-hypothesis, as in the source.
+finite type over `k`, the divisorial PCF property holds because separability
+is automatic for such a map.
 
 `paper-p.tex` correspondence: Definition 3.3 (`def:pcfawd`). -/
 theorem isPCFAllDivisors_of_topologicalKrullDim_zero_of_comp_eq
@@ -172,12 +171,12 @@ theorem end_pow_asHom_comp_eq {X S : Scheme.{u}} (s : X ⟶ S) (f : X ⟶ X)
       exact hfs
 
 attribute [local instance] specializationOrder in
-/-- `paper-p.tex`, l. 554–555 (dimension inequality): the reduced closure of
+/-- Dimension inequality: the reduced closure of
 a non-generic point of an integral scheme has topological Krull dimension at
 most one less than the ambient scheme. This is the inequality that makes the
-divisor recursion of `def:pcfawd` terminate; the source's equality
-"drops by one" additionally uses the dimension formula for varieties
-(Stacks `0A21`), which is not formalized here. -/
+divisor-only recursion terminate. The dimension formula for varieties
+(Stacks `0A21`) gives equality for a codimension-one closure and is
+formalized separately in `PaperPDimensionDrop`. -/
 theorem topologicalKrullDim_pointClosure_add_one_le
     {X : Scheme.{u}} [IsIntegral X] (y : X) (hy : y ≠ genericPoint X) :
     topologicalKrullDim (pointClosureIdealSheaf y).subscheme + 1 ≤
@@ -247,12 +246,13 @@ theorem topologicalKrullDim_pointClosure_le_zero
             exact_mod_cast (by omega : d ≤ 0)
       exact_mod_cast this
 
-/-- **`paper-p.tex`, l. 571.** In dimension one (more precisely, dimension at
-most one), PCF all the way down is the same as PCF, for finite dominant
+/-- In dimension at most one, the divisor-only recursion is equivalent to PCF,
+for finite dominant
 `k`-morphisms of integral schemes locally of finite type over `k`. PCF here is
-the source's separable normalized PCF (convention C5).
+separable normalized PCF. This is a supporting divisorial result, rather than
+an exact statement of the all-subvariety definition.
 
-`paper-p.tex` correspondence: Definition 3.3 (`def:pcfawd`). -/
+`paper-p.tex` consequence: Definition 3.3 (`def:pcfawd`). -/
 theorem isPCFAllDivisors_iff_of_topologicalKrullDim_le_one
     (k : Type u) [Field k]
     {X : Scheme.{u}} [IsIntegral X] [IsLocallyNoetherian X] [NoetherianSpace X]

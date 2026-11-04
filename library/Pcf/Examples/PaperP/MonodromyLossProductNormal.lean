@@ -14,7 +14,7 @@ public import Pcf.Stacks.Common.RegularNormal
 /-!
 # `E ×ₖ ℙ¹` is normal (`ex:monodromy-loss`)
 
-For `paper-p.tex`, Example `ex:monodromy-loss` (l. 846–868): `F` lives on the normal variety
+For `paper-p.tex`, Example `ex:monodromy-loss`: `F` lives on the normal variety
 `E ×ₖ ℙ¹`, which is the normalization of `X`.
 
 * `isIntegrallyClosed_of_spec_stalks`, `stalk_isIntegrallyClosed_of_isOpenImmersion` (general);
