@@ -25,6 +25,7 @@ registry project, and both build on the shared library.
 | `char-zero/blueprint/` | Source blueprint for the mathematical body of `paper.tex`, with checked Lean declaration links. |
 | `char-p/lean/` | Formalization of `paper-p.tex`: Lake project requiring `../../library`. See its `readme.md` and [`char-p/THEOREM-A.md`](char-p/THEOREM-A.md). |
 | `char-p/blueprint/` | Blueprint for `paper-p.tex` (in preparation). |
+| `preimage-fields/lean/` | Finite ramification of inverse-image fields: a separate Palomar project using `../../library`, with a tracked excerpt of the private manuscript. |
 | `legacy/entry-0/` | The earlier single-project Palomar package, superseded by the per-manuscript projects and never registered. Not built. |
 | `.github/workflows/` | Manually triggered Palomar preflights. |
 
@@ -40,6 +41,13 @@ example. `char-zero/lean/readme.md` maps each manuscript label to its declaratio
 `p > 0` with prime-to-`p` monodromy, and `Pcf.isPCFAllSubvarieties_charZero_of_downstairsPCF`
 in characteristic zero. See [`char-p/THEOREM-A.md`](char-p/THEOREM-A.md).
 
+**Inverse-image fields (`preimage-fields/lean`).** Theorem `thm:ramification` of
+`preimage-fields.tex`: `PreimageFields.thm_ramification` gives one finite set of
+bad primes for all levels, and `PreimageFields.thm_ramification_infty` handles
+finite subextensions of the union. The manuscript wording and its two
+interpretive points are recorded in
+[`preimage-fields/lean/fidelity.md`](preimage-fields/lean/fidelity.md).
+
 The proofs use only the axioms `propext`, `Classical.choice` and `Quot.sound`. Zariski–Nagata
 purity (Stacks 0BMB) and Abhyankar's lemma (Stacks 0EYG/0EYH) are proved here, not assumed.
 The census of assumed inputs and proof routes is [`library/AXIOMS.md`](library/AXIOMS.md).
@@ -54,6 +62,7 @@ Lean `v4.35.0` and Mathlib `v4.35.0` (pinned in each `lean-toolchain` and
 cd library && lake exe cache get && lake build
 cd ../char-zero/lean && lake build main PaperCharZeroChallenge PaperCharZeroSolution
 cd ../../char-p/lean && lake build
+cd ../../preimage-fields/lean && lake build
 ```
 
 Palomar submission parameters for the characteristic-zero entry: project path
@@ -82,6 +91,8 @@ from source commit `05890ba0b0453c289157df45c5bbe472551b1025`.
 The characteristic-`p` project has no public registry entry yet. Its local
 package records no submission. An earlier single-project package (now
 `legacy/entry-0/`) was submitted on 2026-10-17 and never registered.
+The inverse-image-fields package is in preparation and has no Palomar
+submission or registration. Its selected project path is `preimage-fields/lean`.
 
 ## License
 

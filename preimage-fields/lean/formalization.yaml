@@ -1,0 +1,104 @@
+# Palomar metadata for the fixed-curve finite-ramification proof.
+# Prepared locally; no submission, review by Palomar, or registration is claimed.
+version: v0.4
+
+project:
+  name: "Finite ramification of inverse-image fields of PCF maps"
+  description: |
+    Let R be a Dedekind domain with characteristic-zero fraction field K,
+    X an integral separated finite-type K-scheme, and φ : X → X a finite
+    surjective K-morphism. Suppose the lift of φ to the normalization is
+    post-critically finite: the forward images of ramified codimension-one
+    points form a finite set. For every closed point x of X, one finite set
+    of nonzero primes of R bounds the ramification of every inverse-image
+    field K_n(x). Consequently, every finite subextension of the union
+    K_∞(x) is unramified outside the same set.
+
+    The inverse-image field K_n(x) is the compositum in an algebraic closure
+    of K of all K-conjugates of residue fields of points above x under φ^n.
+    Ramification outside a finite set is expressed through Mathlib's
+    unramifiedness of the integral closure at every nonzero prime outside it.
+    The Challenge also selects existence and uniqueness of the normalization
+    lift so that the PCF hypothesis is not vacuous. The proof uses the
+    manuscript's fixed-curve and one-arithmetic-model argument; geometric
+    and spreading-out inputs are proved in the Solution development, not
+    assumed in the compared theorems.
+
+    Only Theorem thm:ramification and its K_∞ clause are selected. The
+    characteristic-p counterexample is built but is not a compared claim.
+    The disconnected-fibre example and the Bridy-et-al. comparison remark
+    are only partially formalized. The manuscript currently describes φ as
+    a self-map of a variety over K without explicitly saying K-morphism;
+    the Lean statement makes that intended condition explicit because the
+    manuscript proof uses K-linear residue embeddings and spreading out.
+  authors:
+    - Taylor Dupuy
+    - Thomas Tucker
+    - Zhuoran Wang
+  responsible_maintainers:
+    - Taylor Dupuy
+  license: Apache-2.0
+
+classification:
+  arxiv: ["math.AG", "math.NT", "math.DS"]
+  msc2020: ["14G05", "37P55"]
+
+sources:
+  - title: "Finite ramification of inverse-image fields of PCF maps"
+    type: paper
+    authors: [Taylor Dupuy, Thomas Tucker, Zhuoran Wang]
+    identifier: "Manuscript in preparation; not yet public"
+    relationship: adapts
+    author_endorsement: participated
+    note: >
+      Theorem thm:ramification and the definitions def:pcf and
+      def:preimage-fields in latex/preimage-fields.tex of the private pcf
+      repository. The compared Lean theorem makes φ a K-morphism explicit;
+      the source proof uses that property. The source's phrase "positive
+      ramification degree" is read as ramification index greater than one.
+      The compared source passages are preserved in
+      source-excerpt.md at this commit. The complete private manuscript may
+      not accompany a public release.
+  - title: "Finite ramification for preimage fields of postcritically finite morphisms"
+    type: paper
+    authors: [Andrew Bridy, Patrick Ingram, Rafe Jones, Jamie Juul, Alon Levy, Michelle Manes, Simon Rubinstein-Salzedo, Joseph H. Silverman]
+    identifier: "Math. Res. Lett. 24 (2017), no. 6, 1633–1647; arXiv:1511.00194"
+    relationship: background
+    note: "The manuscript compares its result with Theorems 3 and 8."
+  - title: "The Stacks Project"
+    type: book
+    identifier: "https://stacks.math.columbia.edu/"
+    relationship: background
+    note: >
+      The proof uses the statements cited in the manuscript, including
+      purity (Tag 0BMB), Abhyankar's lemma (Tags 0EYG and 0EYH), universal
+      openness (Tag 0F32), and spreading-out results (Tags 01ZM, 01ZO,
+      01ZC, and 07RP). The formalization proves the needed special cases.
+
+automation:
+  methods:
+    - method: agent
+      tool_setup: >
+        Claude Code desktop app Code tab, Claude Code 2.1.322, coordinating
+        Claude Opus 5.5 and background Agent-tool subagents, using the
+        using-leanpowers workflow.
+      notes: >
+        The November 10–11, 2026 formalization loop wrote the substantive
+        proof. Its private task record is
+        ai/2026-11-10-lean-formalization-loop/ai-usage.md in pcf.
+    - method: agent
+      tool_setup: >
+        OpenAI Codex desktop, GPT-6 family, using the using-leanpowers,
+        lean-project, lean-verify and lean-fidelity skills.
+      notes: >
+        The November 12, 2026 packaging pass independently compared the
+        manuscript and current theorem types, built the package, and added
+        the Mathlib-only Challenge, Solution selector, and metadata.
+
+review:
+  status: agent-reviewed
+  notes: >
+    The theorem's statement and supporting definitions were reviewed by
+    agents against the November 12, 2026 private manuscript snapshot.
+    The explicit K-morphism and ramification-index readings are disclosed
+    above. No human mathematical review or Palomar review is claimed.

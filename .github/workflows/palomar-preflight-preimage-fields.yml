@@ -1,0 +1,19 @@
+# Palomar mechanical preflight for the preimage-fields/lean entry.
+# Advisory only: this workflow does not submit or register a Palomar entry.
+# Manual trigger verifies this repository at the triggering public commit.
+name: Palomar preflight (preimage-fields)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  palomar-preflight:
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@14aa8d6b3c2f14a8540605e37144560b9a00e7e7
+    with:
+      repository: ${{ github.repository }}
+      commit: ${{ github.sha }}
+      pipeline_commit: 14aa8d6b3c2f14a8540605e37144560b9a00e7e7
+      request_id: pimgfldpre01
+      mode: full
+      execution_profile: palomar-standard-v1
+      options: '{"project_path":"preimage-fields/lean","comparator_config_path":"preimage-fields/lean/comparator.json","formalization_metadata_path":"preimage-fields/lean/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'

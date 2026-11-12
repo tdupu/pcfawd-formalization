@@ -1,0 +1,14 @@
+{
+  "challenge_module": "PreimageFieldsChallenge",
+  "solution_module": "PreimageFieldsSolution",
+  "theorem_names": [
+    "PreimageFields.thm_ramification",
+    "PreimageFields.thm_ramification_infty",
+    "Pcf.Palomar.existsUnique_isNormalizationLift"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

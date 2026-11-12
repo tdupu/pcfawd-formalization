@@ -1,0 +1,22 @@
+name = "paper_preimage_fields"
+version = "0.1.0"
+defaultTargets = ["PreimageFields", "PreimageFieldsChallenge", "PreimageFieldsSolution"]
+packagesDir = "../../library/.lake/packages"
+
+[leanOptions]
+pp.unicode.fun = true
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+
+[[require]]
+name = "pcfawd"
+path = "../../library"
+
+[[lean_lib]]
+name = "PreimageFields"
+
+[[lean_lib]]
+name = "PreimageFieldsChallenge"
+
+[[lean_lib]]
+name = "PreimageFieldsSolution"
