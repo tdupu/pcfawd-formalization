@@ -20,6 +20,7 @@ For `paper-p.tex`, Example `ex:pinched` and the unlabelled remark following it
 * `pinched_isDomain`, `pinched_finiteType`: `R` is a domain of finite type
   over `k`, so `X = Spec R` is an integral affine (hence separated) scheme of
   finite type over `k`.
+* `pinched_isSeparated`: the affine scheme `X` is separated.
 * `pinched_isIntegral`, `pinched_moduleFinite`: `k[z,w]` is integral, hence
   finite, over `R` (the manuscript's `(h - h(p₁))(h - h(p₂)) ∈ R`).
 * `pinched_isFractionRing`: `R ⊆ k[z,w]` is birational (`(w-1)·k[z,w] ⊆ R`).
@@ -131,6 +132,10 @@ instance pinched_finiteType : Algebra.FiniteType k (PinchedRing k) := by
 instance pinched_isNoetherianRing : IsNoetherianRing (PinchedRing k) :=
   Algebra.FiniteType.isNoetherianRing k (PinchedRing k)
 
+/-- The pinched plane is separated because it is affine. -/
+instance pinched_isSeparated :
+    (Spec (.of (PinchedRing k))).IsSeparated := inferInstance
+
 /-- The manuscript's integrality argument: `h` is a root of the monic
 `(T - h(p₁))(T - h(p₂)) - (h - h(p₁))(h - h(p₂))`, whose coefficients lie in `R`. -/
 instance pinched_isIntegral : Algebra.IsIntegral (PinchedRing k) (PlaneRing k) := by
@@ -226,6 +231,7 @@ theorem pinched_not_isNormalScheme : ¬ Pcf.IsNormalScheme (Spec (.of (PinchedRi
   norm_num at hmem
 
 #print axioms pinched_finiteType
+#print axioms pinched_isSeparated
 #print axioms pinched_isIntegral
 #print axioms pinched_moduleFinite
 #print axioms pinched_isFractionRing

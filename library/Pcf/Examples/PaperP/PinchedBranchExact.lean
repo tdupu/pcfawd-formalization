@@ -7,6 +7,7 @@ module
 
 public import Pcf.Examples.PaperP.PinchedPostcritical
 public import Pcf.Examples.PaperP.FrobeniusPinchingBranchExact
+public import Pcf.Examples.CharZeroPaperSquaring
 
 /-!
 # The pinched plane: `PC(f) = {ν(V(z)), ν(V(w))}` and `f` is PCF
@@ -21,6 +22,7 @@ The ambient `f̃ = (z², w²)` is literally the map `Hs` of `ex:frobenius-pinchi
 `FrobeniusPinchingBranchExact.Hs_ramificationIdx_axis_ne_one`) are reused verbatim.
 
 * `lift_eq_canonical`: the canonical lift of `f` to `normalization(X) ≅ 𝔸²` is `f̃`.
+* `fTilde_jacobian_det`: the polynomial Jacobian of `f̃ = (z²,w²)` is `4zw`.
 * `weightedBranchPointSet_eq`: the normalized weighted branch divisors of `f` are exactly
   `ν(V(z))`, `ν(V(w))` (`axisImage 0`, `axisImage 1`, distinct: `axisImage_injective`).
 * `weightedPostcriticalPointSet_eq`: `PC(f) = {ν(V(z)), ν(V(w))}`.
@@ -55,6 +57,22 @@ noncomputable abbrev Xs := Spec (.of R)
 theorem fTilde_eq_Hs : fTilde k = Hs k := by
   unfold fTilde Hs
   rfl
+
+/-- The Jacobian determinant of the plane map `f̃(z,w) = (z²,w²)` is `4zw`.
+
+`paper-p.tex` correspondence: Example `ex:pinched`, in the paragraph computing
+the branch locus of `f̃`. -/
+theorem fTilde_jacobian_det :
+    Matrix.det (fun i j : Fin 2 =>
+      pderiv j (squaringMap k (X i : PlaneRing k))) =
+    4 * X (0 : Fin 2) * X (1 : Fin 2) := by
+  have hm : ∀ i : Fin 2, squaringMap k (X i : PlaneRing k) = X i ^ 2 := by
+    intro i
+    fin_cases i <;> simp [squaringMap]
+  simp_rw [hm]
+  rw [Pcf.Examples.CharZeroPaperSquaring.polynomial_jacobian]
+  simp [Matrix.det_fin_two, Matrix.diagonal]
+  ring
 
 theorem two_ne_zero' : (2 : k) ≠ 0 := two_ne_zero
 

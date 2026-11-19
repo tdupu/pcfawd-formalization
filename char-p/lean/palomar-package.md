@@ -3,16 +3,18 @@
 Prepared 2026-10-29 for project path `char-p/lean`, modelled on the
 characteristic-zero package in `char-zero/lean`. Its preflight workflow is
 `.github/workflows/palomar-preflight-char-p.yml` (request id `pcharppre001`).
-The statement and source-scope account was refreshed on 2026-11-04 against
+The statement and source-scope account was refreshed on 2026-11-18 against
 the private `pcf/latex/paper-p.tex` working copy (SHA-256
-`56e91893a8588a0c83fb9a13e3f0d9ae28d54502b2899708389f67d5c8fc8dbb`) and the shared library at commit
-`dcfcb512f9cc10c4d11551de7a79f828418cf9b7`; the source digest is recorded in the target-specific
-metadata. A 2026-11-04 AI claim-level review of the manuscript pinned the
-digest `14f29b99d210238a92e13047921746a7fcc423f72f7192efe54eeb7c04876a7f`, which differs from the working copy's
-digest above (the commit message of the working copy mentions edits that may postdate
-the pin); the difference has not been reconciled by a diff against the
-reviewed text. The October 29 build and
-review receipts remain historical.
+`42c50589261370cb1bf13288ffe9fafdab7b52b5996847e97a42a97f1169249d`), with the shared library synchronized from the
+private development on the same day; the source digest is recorded in the
+target-specific metadata. The text of Theorem `thm:A` and of Definitions
+`def:prime-to-p`, `def:geometric-length`, `def:crit-branch`, `def:pcf` and
+`def:pcfawd` in that copy was compared, with comments and whitespace
+normalized, against the 2026-11-04 copy (SHA-256
+`56e91893a8588a0c83fb9a13e3f0d9ae28d54502b2899708389f67d5c8fc8dbb`) the selected statements were last checked against,
+and is identical apart from added "See Figure" sentences. The earlier
+review digest `14f29b99…` is superseded by this comparison. The October 29
+and November 4 build and review receipts remain historical.
 No submission or registration has occurred, and none is claimed by this file.
 Preparing this package and submitting it are separate acts; submission needs
 its own explicit authorization.
@@ -156,7 +158,8 @@ two-case headline Theorem A; the current manuscript is not selected in full.
   formalized in the shared library, they are built but not compared.
 - The revised manuscript adds `ex:periodic-curve-no-divisor` and
   `prop:covered-returns`. Neither is a selected Palomar declaration. The
-  former has no Lean counterpart; the latter has the library theorems
+  former is formalized only conditionally, under two stated hypotheses
+  (namespace `Pcf.PaperP.AbelianDivisorContainment`); the latter has the library theorems
   `Pcf.paperP_covered_returns_unconditional` (`p > 0`) and
   `Pcf.paperP_covered_returns_charZero_unconditional` (`p = 0`), not selected
   here. The explanatory `rem:sharpness` is also unselected. These must
@@ -170,13 +173,17 @@ From this directory:
 lake build main PaperCharPChallenge PaperCharPSolution
 ```
 
-This passed on 2026-10-29 and again on 2026-11-04 (against library commit
-`dcfcb512f9cc10c4d11551de7a79f828418cf9b7`) with
-`Build completed successfully (3992 jobs)`; a plain `lake build` also passed
-on 2026-11-04 (3982 jobs). The
+This passed on 2026-10-29 and on 2026-11-04 (against library commit
+`dcfcb512f9cc10c4d11551de7a79f828418cf9b7`, 3992 jobs). On 2026-11-18, after the shared library was
+synchronized from the private development, `lake build Pcf` in `library/`
+completed (5018 jobs), `lake build main PaperCharPStatement PaperCharPBridge
+PaperCharPChallenge PaperCharPSolution` here completed (3994 jobs), and
+`lake build` in `char-zero/lean` still completed (4475 jobs), with no
+errors and no `sorryAx` in any log. The four elaborated types below were
+re-printed and are unchanged. The
 only warnings in these modules are the four intended
 `declaration uses 'sorry'` warnings in the Challenge, at the four selected
-theorems. `#print axioms` in the Solution (unchanged on 2026-11-04):
+theorems. `#print axioms` in the Solution (unchanged on 2026-11-04 and 2026-11-18):
 
 ```text
 'PaperCharP.Palomar.theoremA_positiveCharacteristic' depends on axioms: [propext, Classical.choice, Quot.sound]

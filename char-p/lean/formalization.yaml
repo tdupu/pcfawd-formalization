@@ -88,8 +88,9 @@ project:
     manuscript's examples, Lemma lem:allsubvar-iterate, Theorem
     thm:allsubvar-pcfawd, the normalized blow-up argument and other results
     are not selected statements, even where the shared library builds
-    related declarations. In particular, ex:periodic-curve-no-divisor has
-    no identified exact Lean counterpart, and prop:covered-returns has
+    related declarations. In particular, ex:periodic-curve-no-divisor is
+    formalized only conditionally (namespace
+    Pcf.PaperP.AbelianDivisorContainment, under two stated hypotheses), and prop:covered-returns has
     library theorems Pcf.paperP_covered_returns_unconditional (p > 0)
     and Pcf.paperP_covered_returns_charZero_unconditional (p = 0), which
     are not selected statements of this entry. The present entry makes no
@@ -110,7 +111,7 @@ sources:
   - title: "PCF all the way down: preperiodic subvarieties in any codimension, in any characteristic"
     type: paper
     authors: [Taylor Dupuy, Thomas Tucker, Zhuoran Wang]
-    identifier: "Private manuscript paper-p.tex; SHA-256 56e91893a8588a0c83fb9a13e3f0d9ae28d54502b2899708389f67d5c8fc8dbb; working copy 2026-11-04"
+    identifier: "Private manuscript paper-p.tex; SHA-256 42c50589261370cb1bf13288ffe9fafdab7b52b5996847e97a42a97f1169249d; working copy 2026-11-17"
     relationship: adapts
     author_endorsement: participated
     note: >
@@ -167,12 +168,17 @@ review:
     the selected full types and bridge definitions. A 2026-11-04 AI
     claim-level review of the whole manuscript (60 of its 63 labelled items
     recorded FORMALIZED against the shared library at commit
-    dcfcb512f9cc10c4d11551de7a79f828418cf9b7; the three others are ex:periodic-curve-no-divisor, which has
-    no Lean, and two items that are not claims) found the selected
-    statements still matching; the review pinned a source digest that
-    differs from the one above, which is the digest of the working copy
-    at packaging time. The example and covered-returns proposition are
-    outside the selected scope. No human author review or Palomar review
+    dcfcb512f9cc10c4d11551de7a79f828418cf9b7) found the selected
+    statements still matching. AI blueprint reviews on 2026-11-15 and
+    2026-11-17 recorded 68 of the current manuscript's 72 labelled items
+    FORMALIZED against the current shared library; the other four are
+    ex:periodic-curve-no-divisor (formalized only conditionally) and three
+    items that are not claims (two open questions and a literature
+    pointer). On 2026-11-18 the text of thm:A and of the five selected
+    definitions in the digest above was compared with the 2026-11-04
+    working copy (SHA-256 56e91893...) and found identical apart from
+    added figure references. The example and covered-returns proposition
+    are outside the selected scope. No human author review or Palomar review
     is claimed. Current local build evidence and remaining verification
     limits are recorded in palomar-package.md. A full exact-commit Palomar
     preflight and the subsequent editorial process remain separate

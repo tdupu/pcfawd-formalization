@@ -21,7 +21,8 @@ For `paper-p.tex`, Example `ex:pinched` and the Singular remark inside it:
 * `genMap_range`: `R = k[w, z², z(w - 1), z³ - 4z]` (this restates
   `Pcf.Examples.Pinched.adjoin_pinchedGenerators_eq` as the range of `k[a,b,c,d] → k[z,w]`).
 * `rel`, `genMap_rel`: the five relations of the remark in `a = w`, `b = z²`,
-  `c = z(w - 1)`, `d = z³ - 4z` (Singular's output, a Gröbner basis):
+  `c = z(w - 1)`, `d = z³ - 4z`. Singular reports them as a Gröbner basis;
+  that property has not been proved in Lean:
   `bc - ad - 4c + d`, `b³ - 8b² - d² + 16b`, `ab² - 4ab - b² - cd + 4b`,
   `a²b - 2ab - c² + b`, `a³d + 4a²c - c³ - 3a²d - 8ac + 3ad + 4c - d`.
 * `ker_genMap`: they **generate** the kernel of `k[a,b,c,d] → R`;
