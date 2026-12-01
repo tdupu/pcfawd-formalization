@@ -12,12 +12,12 @@ on:
 
 jobs:
   palomar-preflight:
-    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@14aa8d6b3c2f14a8540605e37144560b9a00e7e7
+    uses: PalomarRegistry/PalomarSubmission/.github/workflows/submission.yml@351a8fde2398f75215fc3e4ada37061d0ef4f151
     with:
       repository: ${{ github.repository }}
       commit: ${{ github.sha }}
-      pipeline_commit: 14aa8d6b3c2f14a8540605e37144560b9a00e7e7
-      request_id: pcharppre001
+      pipeline_commit: 351a8fde2398f75215fc3e4ada37061d0ef4f151
+      request_id: pcharppre002
       mode: full
       execution_profile: palomar-standard-v1
       options: '{"project_path":"char-p/lean","comparator_config_path":"char-p/lean/comparator.json","formalization_metadata_path":"char-p/lean/formalization.yaml","authorization_relationship":"I am a responsible author or maintainer"}'
